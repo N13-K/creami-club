@@ -25,12 +25,14 @@
 
 /* Four choices including All; keep the new easy collection readable on phones. */
 .browse-tools{flex-wrap:wrap}.segments{flex-wrap:wrap}.search{flex:1;min-width:240px}.segments [data-category="easy"]{max-width:225px;white-space:normal}.badge.easy{background:#e0eaff;color:#244c8c;max-width:calc(100% - 48px);font-size:10px}.easy-intro{border:1px solid #cad9ef;background:#edf4ff;color:#315478;border-radius:10px;padding:16px 19px;font-size:14px;line-height:1.75;margin:0 0 20px}.easy-intro strong{color:#203f6b}.card-meta{flex-wrap:wrap;row-gap:6px}[data-theme="dark"] .badge.easy{background:#1c3b64eb;color:#c5dcff}[data-theme="dark"] .easy-intro{background:#172b46;border-color:#385881;color:#bed0e8}[data-theme="dark"] .easy-intro strong{color:#e0ecff}@media(max-width:700px){.segments{display:grid;grid-template-columns:1fr 1fr;gap:5px}.segments button{min-height:63px;font-size:14px}.segments [data-category="easy"]{max-width:none}.badge.easy{font-size:9px;line-height:1.35}.easy-intro{padding:14px;font-size:14px}.search{min-width:0}.card-meta span+span:before{margin-right:5px}}
+
+.easy-split{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:0 0 22px}.easy-split button{border:1px solid var(--line);border-radius:8px;padding:12px 16px;background:transparent;color:var(--ink);font-size:14px;min-height:44px}.easy-split button.selected{background:var(--green);border-color:var(--green);color:white}.easy-split button span{margin-left:7px;font-weight:700}.easy-split p{flex-basis:100%;font-size:13px;line-height:1.7;color:var(--muted);margin:5px 0 0}[data-theme="dark"] .easy-split button.selected{color:#0b1930;background:#75aaff;border-color:#75aaff}@media(max-width:700px){.easy-split{display:grid;grid-template-columns:1fr 1fr}.easy-split button:first-child{grid-column:1/-1}.easy-split p{grid-column:1/-1}.easy-split button{padding:12px 8px}}
 </style></head>
 <body>
 <header><a class="brand" href="#" aria-label="The Creami Club home"><span class="brand-icon">♧</span> the creami club<span class="brand-period">.</span></a><nav aria-label="Main navigation"><button class="nav active" data-page="recipes">Recipes</button><button class="nav" data-page="favorites">My favorites <span id="fav-count">0</span></button><button class="nav shop-nav" data-page="shopping"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1 13H4L5 8Zm4 0V6a3 3 0 0 1 6 0v2"/></svg> Shopping list <span id="shop-count">0</span></button><button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><svg class="moon-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14a8 8 0 0 1-10-10 8.5 8.5 0 1 0 10 10Z"/></svg><svg class="sun-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><span id="theme-label">Dark mode</span></button></nav></header>
 <main>
-<section class="hero" id="hero"><div class="hero-copy"><p class="eyebrow"><span></span> YOUR NEXT FAVORITE PINT STARTS HERE</p><h1>Good mood.<br>Great <span>scoops.</span></h1><p class="hero-description">Lighter, richer, or extra easy. Find your Ninja CREAMi recipe, grab the ingredients, and make it yours.</p><div class="hero-actions"><button class="primary" id="explore">Find my next scoop</button><span>Made at home. Loved by the spoonful.</span></div><div class="hero-bottom"><span><b id="total-recipes">116</b> recipes to explore</span><i></i><span><b>3</b> ways to find your scoop</span></div></div><div class="hero-art"><div class="orbit"></div><div class="floating-tag top-tag">a scoop of happiness</div><svg class="scoop-art" viewBox="0 0 520 460" role="img" aria-label="Illustration of strawberry, vanilla, and pistachio ice cream scoops in a green cup"><defs><radialGradient id="pink" cx="33%" cy="25%"><stop stop-color="#ffe8de"/><stop offset=".55" stop-color="#eda8a3"/><stop offset="1" stop-color="#cc777b"/></radialGradient><radialGradient id="vanilla" cx="30%" cy="25%"><stop stop-color="#fffbe7"/><stop offset=".6" stop-color="#f1dbac"/><stop offset="1" stop-color="#cfab76"/></radialGradient><radialGradient id="green" cx="30%" cy="25%"><stop stop-color="#e2e8b0"/><stop offset=".6" stop-color="#b8c985"/><stop offset="1" stop-color="#879a5b"/></radialGradient><linearGradient id="cup"><stop stop-color="#143b2a"/><stop offset=".5" stop-color="#346749"/><stop offset="1" stop-color="#183f2c"/></linearGradient><filter id="shadow"><feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#38563c" flood-opacity=".22"/></filter><filter id="texture"><feTurbulence type="fractalNoise" baseFrequency=".055" numOctaves="3" result="noise"/><feDiffuseLighting in="noise" lighting-color="white" surfaceScale="1.6" diffuseConstant=".45" result="light"><feDistantLight azimuth="40" elevation="55"/></feDiffuseLighting><feBlend in="SourceGraphic" in2="light" mode="soft-light"/></filter></defs><ellipse cx="265" cy="420" rx="150" ry="15" fill="#365d3e" opacity=".12"/><g filter="url(#shadow)"><path d="M138 279h249l-27 111q-5 28-95 28t-96-28z" fill="url(#cup)"/><ellipse cx="262" cy="282" rx="125" ry="25" fill="#1a402d"/><g filter="url(#texture)"><path d="M158 288q-54-10-42-51-16-32 13-59 6-36 43-45 45-25 80 12 43 13 43 57 22 36-4 65-11 29-57 27z" fill="url(#pink)"/><path d="M290 292q-45-13-35-50-16-35 16-61 8-33 47-39 40-18 72 13 40 17 34 53 18 37-7 64-20 26-60 23z" fill="url(#green)"/><path d="M208 204q-47-13-35-49-13-36 16-59 6-36 43-40 37-23 69 6 42 11 39 49 22 30-1 61-9 30-47 34z" fill="url(#vanilla)"/></g><g stroke="#826945" stroke-width="3" stroke-linecap="round" opacity=".6"><path d="m219 97 2 5m56 31 3 2m-32 40 1 4m54-72-1 4m-90 34 3 3"/></g><g fill="#c35b63" opacity=".65"><ellipse cx="159" cy="206" rx="4" ry="6" transform="rotate(30 159 206)"/><ellipse cx="220" cy="245" rx="3" ry="5"/><ellipse cx="167" cy="263" rx="4" ry="3"/></g><g stroke="#5e723d" stroke-width="6" stroke-linecap="round"><path d="m331 196 5 4m37 32-4 4m-65 25 5-2"/></g><ellipse cx="263" cy="303" rx="118" ry="10" fill="#163c2a" opacity=".5"/><text x="263" y="350" text-anchor="middle" fill="#f0edcc" font-size="19" font-family="Georgia,serif" font-style="italic">one happy pint.</text><path d="M200 371q62 14 124 0" stroke="#e4e5bd" stroke-width="1" opacity=".6" fill="none"/></g></svg><div class="floating-tag bottom-tag"><span class="mini-star">✳</span> Your kitchen. Your kind of creamy.</div><span class="art-note">A LITTLE SOMETHING FOR EVERY CRAVING</span></div></section>
-<section id="browse"><div class="section-top"><div><p class="eyebrow">THE RECIPE COLLECTION</p><h2 id="page-title">What's your scoop?</h2></div><p id="page-subtitle">Find the one worth making freezer space for.</p></div><div id="recipe-controls"><div class="browse-tools"><div class="segments" aria-label="Recipe category"><button class="selected" data-category="all">All scoops</button><button data-category="light">Lighter scoops <span id="light-count">52</span></button><button data-category="treat">Treat yourself <span id="treat-count">52</span></button><button data-category="easy">Easy ingredients &amp; prep <span id="easy-count">15</span></button></div><label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></svg><input id="search" placeholder="Search flavors or ingredients…" aria-label="Search flavors or ingredients"></label></div><div class="filter-row"><span id="results-count" role="status" aria-live="polite"></span><label class="flavor-select"><span>Flavor</span><select id="flavor-filter"><option value="all">All flavors</option><option value="fruit">Fruit & citrus</option><option value="dessert">Cookies, cake & dessert</option><option value="nutty">Peanut butter & nuts</option><option value="coffee">Coffee, tea & spice</option><option value="chocolate">Chocolate bases</option></select></label><div class="chips"><button data-filter="easy">5 ingredients or less</button><button data-filter="protein">Protein-focused</button><button data-filter="vanilla">Vanilla base</button><button data-filter="dairyfree">Dairy-free</button><button data-filter="rich">Dense & creamy</button><button data-filter="pudding">With instant pudding</button><button id="reset" hidden>Reset filters</button></div></div></div><p class="easy-intro" id="easy-intro" hidden><strong>Keep it simple.</strong> Up to 5 ingredients, 3–5 minutes of hands-on prep, and no cooking. Ready-to-drink shakes and instant pudding keep shopping and mixing easy. Freeze every pint for 24 hours before spinning.</p><p class="collection-note" id="collection-note">Full ingredient lists, measured texture helpers, and a combined grocery list for every pint. Original flavor adaptations are identified inside each recipe.</p><div class="grid" id="recipes"></div><div id="load-more-wrap" class="load-more-wrap"><button class="secondary" id="load-more">Show more recipes</button><p id="browse-progress"></p></div><div id="shopping" hidden></div></section>
+<section class="hero" id="hero"><div class="hero-copy"><p class="eyebrow"><span></span> YOUR NEXT FAVORITE PINT STARTS HERE</p><h1>Good mood.<br>Great <span>scoops.</span></h1><p class="hero-description">Lighter, richer, or extra easy. Find your Ninja CREAMi recipe, grab the ingredients, and make it yours.</p><div class="hero-actions"><button class="primary" id="explore">Find my next scoop</button><span>Made at home. Loved by the spoonful.</span></div><div class="hero-bottom"><span><b id="total-recipes">161</b> recipes to explore</span><i></i><span><b>3</b> ways to find your scoop</span></div></div><div class="hero-art"><div class="orbit"></div><div class="floating-tag top-tag">a scoop of happiness</div><svg class="scoop-art" viewBox="0 0 520 460" role="img" aria-label="Illustration of strawberry, vanilla, and pistachio ice cream scoops in a green cup"><defs><radialGradient id="pink" cx="33%" cy="25%"><stop stop-color="#ffe8de"/><stop offset=".55" stop-color="#eda8a3"/><stop offset="1" stop-color="#cc777b"/></radialGradient><radialGradient id="vanilla" cx="30%" cy="25%"><stop stop-color="#fffbe7"/><stop offset=".6" stop-color="#f1dbac"/><stop offset="1" stop-color="#cfab76"/></radialGradient><radialGradient id="green" cx="30%" cy="25%"><stop stop-color="#e2e8b0"/><stop offset=".6" stop-color="#b8c985"/><stop offset="1" stop-color="#879a5b"/></radialGradient><linearGradient id="cup"><stop stop-color="#143b2a"/><stop offset=".5" stop-color="#346749"/><stop offset="1" stop-color="#183f2c"/></linearGradient><filter id="shadow"><feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#38563c" flood-opacity=".22"/></filter><filter id="texture"><feTurbulence type="fractalNoise" baseFrequency=".055" numOctaves="3" result="noise"/><feDiffuseLighting in="noise" lighting-color="white" surfaceScale="1.6" diffuseConstant=".45" result="light"><feDistantLight azimuth="40" elevation="55"/></feDiffuseLighting><feBlend in="SourceGraphic" in2="light" mode="soft-light"/></filter></defs><ellipse cx="265" cy="420" rx="150" ry="15" fill="#365d3e" opacity=".12"/><g filter="url(#shadow)"><path d="M138 279h249l-27 111q-5 28-95 28t-96-28z" fill="url(#cup)"/><ellipse cx="262" cy="282" rx="125" ry="25" fill="#1a402d"/><g filter="url(#texture)"><path d="M158 288q-54-10-42-51-16-32 13-59 6-36 43-45 45-25 80 12 43 13 43 57 22 36-4 65-11 29-57 27z" fill="url(#pink)"/><path d="M290 292q-45-13-35-50-16-35 16-61 8-33 47-39 40-18 72 13 40 17 34 53 18 37-7 64-20 26-60 23z" fill="url(#green)"/><path d="M208 204q-47-13-35-49-13-36 16-59 6-36 43-40 37-23 69 6 42 11 39 49 22 30-1 61-9 30-47 34z" fill="url(#vanilla)"/></g><g stroke="#826945" stroke-width="3" stroke-linecap="round" opacity=".6"><path d="m219 97 2 5m56 31 3 2m-32 40 1 4m54-72-1 4m-90 34 3 3"/></g><g fill="#c35b63" opacity=".65"><ellipse cx="159" cy="206" rx="4" ry="6" transform="rotate(30 159 206)"/><ellipse cx="220" cy="245" rx="3" ry="5"/><ellipse cx="167" cy="263" rx="4" ry="3"/></g><g stroke="#5e723d" stroke-width="6" stroke-linecap="round"><path d="m331 196 5 4m37 32-4 4m-65 25 5-2"/></g><ellipse cx="263" cy="303" rx="118" ry="10" fill="#163c2a" opacity=".5"/><text x="263" y="350" text-anchor="middle" fill="#f0edcc" font-size="19" font-family="Georgia,serif" font-style="italic">one happy pint.</text><path d="M200 371q62 14 124 0" stroke="#e4e5bd" stroke-width="1" opacity=".6" fill="none"/></g></svg><div class="floating-tag bottom-tag"><span class="mini-star">✳</span> Your kitchen. Your kind of creamy.</div><span class="art-note">A LITTLE SOMETHING FOR EVERY CRAVING</span></div></section>
+<section id="browse"><div class="section-top"><div><p class="eyebrow">THE RECIPE COLLECTION</p><h2 id="page-title">What's your scoop?</h2></div><p id="page-subtitle">Find the one worth making freezer space for.</p></div><div id="recipe-controls"><div class="browse-tools"><div class="segments" aria-label="Recipe category"><button class="selected" data-category="all">All scoops</button><button data-category="light">Lighter scoops <span id="light-count">52</span></button><button data-category="treat">Treat yourself <span id="treat-count">52</span></button><button data-category="easy">Easy ingredients &amp; prep <span id="easy-count">60</span></button></div><label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></svg><input id="search" placeholder="Search flavors or ingredients…" aria-label="Search flavors or ingredients"></label></div><div class="filter-row"><span id="results-count" role="status" aria-live="polite"></span><label class="flavor-select"><span>Flavor</span><select id="flavor-filter"><option value="all">All flavors</option><option value="fruit">Fruit & citrus</option><option value="dessert">Cookies, cake & dessert</option><option value="nutty">Peanut butter & nuts</option><option value="coffee">Coffee, tea & spice</option><option value="chocolate">Chocolate bases</option></select></label><div class="chips"><button data-filter="easy">5 ingredients or less</button><button data-filter="protein">Protein-focused</button><button data-filter="vanilla">Vanilla base</button><button data-filter="dairyfree">Dairy-free</button><button data-filter="rich">Dense & creamy</button><button data-filter="pudding">With instant pudding</button><button id="reset" hidden>Reset filters</button></div></div></div><p class="easy-intro" id="easy-intro" hidden><strong>Keep it simple.</strong> Up to 5 ingredients, 3–5 minutes of hands-on prep, and no cooking. Choose a protein-focused or fruit option, or a richer dessert. Instant pudding keeps the dairy bases simple. Freeze every pint for 24 hours before spinning.</p><div class="easy-split" id="easy-split" role="group" aria-label="Easy recipe style" hidden><button class="selected" data-easy-group="all">All easy recipes</button><button data-easy-group="light">Healthier <span id="easy-light-count">30</span></button><button data-easy-group="treat">Treat yourself <span id="easy-treat-count">30</span></button><p>Healthier options focus on protein shakes and fruit; treats add richer dairy, cookies or candy. Portions and brands still affect nutrition. Every pint needs a 24-hour freeze.</p></div><p class="collection-note" id="collection-note">Full ingredient lists, measured texture helpers, and a combined grocery list for every pint. Original flavor adaptations are identified inside each recipe.</p><div class="grid" id="recipes"></div><div id="load-more-wrap" class="load-more-wrap"><button class="secondary" id="load-more">Show more recipes</button><p id="browse-progress"></p></div><div id="shopping" hidden></div></section>
 <section class="texture-banner" id="texture-banner"><div><p class="eyebrow">YOUR SCOOP-SHOP TEXTURE GOAL</p><h2>Thick scoops. Big mix-ins.</h2><p>Whole milk, cream, measured instant pudding mix, and a careful re-spin. Start with the richer collection for a Cold Stone-inspired texture.</p></div><button class="primary" id="texture-btn">Get the texture guide</button></section><section class="how-banner" id="how-banner"><div class="banner-title"><span>THE CREAMi ROUTINE</span><h2>Mix. Freeze. Happy.</h2></div><div><b>Mix your base</b><p>Simple ingredients, blended smooth.</p></div><div><b>Freeze for 24 hours</b><p>Plan tonight. Scoop tomorrow.</p></div><div><b>Spin it your way</b><p>Pick the recipe's program and enjoy.</p></div><button id="tips-btn" class="text-button">First-pint tips</button></section>
 <footer><a class="brand" href="#">the creami club.</a><p>An independent recipe companion. Not affiliated with Ninja.<br>Recipes sized for a standard 16 oz pint. Always respect your machine's MAX FILL line.</p><button class="text-button" id="sources-btn">Recipes & sources</button></footer>
 </main><dialog id="detail"><button class="close" aria-label="Close dialog">×</button><div id="detail-content"></div></dialog><div id="toast" role="status" aria-live="polite"></div><script>'use strict';
@@ -5897,7 +5899,7 @@ recipes.push(...[
 
 for (const r of recipes) {
  if (!r.family) r.family = ({'strawberry-protein':'fruit','reeses':'nutty','vanilla-protein':'dessert','cookie-butter':'dessert','banana-pb':'nutty','cookies-cream':'dessert','mango':'fruit','cheesecake':'dessert'})[r.id];
- if (r.program !== 'SORBET' && !r.items.some(i => ['pudding','puddingSf','bananaPudding','chocPuddingSf','cheesecakePuddingSf'].includes(i[0]))) {
+ if (r.program !== 'SORBET' && !r.items.some(i => ['pudding','puddingSf','bananaPudding','chocPuddingSf','cheesecakePuddingSf','regularChocPudding','regularPistachioPudding','regularButterscotchPudding'].includes(i[0]))) {
    r.items.push([r.category === 'light' ? 'puddingSf' : 'pudding',r.category === 'light' ? 5 : 1,r.category === 'light' ? 'g' : 'tbsp']);
  }
  r.tags = r.tags.filter(t => t !== 'easy');
@@ -6458,24 +6460,2260 @@ recipes.push(...[
 function ingredientCount(r){return new Set([...r.items,...r.mix].map(i=>i[0])).size;}
 function isEasyRecipe(r){return ingredientCount(r)<=5&&r.prep<=5;}
 
+
+Object.assign(ingredients,{regularChocPudding:['Chocolate instant pudding mix','Baking'],regularPistachioPudding:['Pistachio instant pudding mix','Baking'],regularButterscotchPudding:['Butterscotch instant pudding mix','Baking']});
+recipes.push(...[
+ {
+  "id": "easy-healthy-strawberry",
+  "name": "Easy Strawberry Cream",
+  "description": "A quick protein-shake base. Hull the strawberries and blend them into the base until completely smooth.",
+  "category": "easy",
+  "easyGroup": "light",
+  "kicker": "EASY · HEALTHIER OPTION",
+  "base": "Protein shake + sugar-free instant pudding",
+  "color": "#e1cba4",
+  "bg": "#e4ecf5",
+  "speck": "#8e6b4a",
+  "type": "vanilla",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "protein"
+  ],
+  "prep": 5,
+  "items": [
+   [
+    "shake",
+    1.25,
+    "cup"
+   ],
+   [
+    "puddingSf",
+    5,
+    "g"
+   ],
+   [
+    "strawberry",
+    0.5,
+    "cup"
+   ]
+  ],
+  "mix": [],
+  "source": "protein",
+  "program": "LITE ICE CREAM",
+  "note": "Hull the strawberries and blend them into the base until completely smooth.",
+  "family": "fruit",
+  "easyFirst": "Whisk the listed ready-to-drink protein shake with the dry instant pudding mix. Hull the strawberries and blend them into the base until completely smooth. Keep ingredients listed under “After spinning” out of the frozen base."
+ },
+ {
+  "id": "easy-healthy-blueberry",
+  "name": "Easy Blueberry Cream",
+  "description": "A quick protein-shake base. Blend blueberries into the base until completely smooth.",
+  "category": "easy",
+  "easyGroup": "light",
+  "kicker": "EASY · HEALTHIER OPTION",
+  "base": "Protein shake + sugar-free instant pudding",
+  "color": "#e1cba4",
+  "bg": "#e4ecf5",
+  "speck": "#8e6b4a",
+  "type": "vanilla",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "protein"
+  ],
+  "prep": 5,
+  "items": [
+   [
+    "shake",
+    1.25,
+    "cup"
+   ],
+   [
+    "puddingSf",
+    5,
+    "g"
+   ],
+   [
+    "blueberry",
+    0.5,
+    "cup"
+   ]
+  ],
+  "mix": [],
+  "source": "protein",
+  "program": "LITE ICE CREAM",
+  "note": "Blend blueberries into the base until completely smooth.",
+  "family": "fruit",
+  "easyFirst": "Whisk the listed ready-to-drink protein shake with the dry instant pudding mix. Blend blueberries into the base until completely smooth. Keep ingredients listed under “After spinning” out of the frozen base."
+ },
+ {
+  "id": "easy-healthy-raspberry",
+  "name": "Easy Raspberry Cream",
+  "description": "A quick protein-shake base. Blend raspberries into the base. Seeds will remain; choose smooth seedless fruit puree if you dislike seeds.",
+  "category": "easy",
+  "easyGroup": "light",
+  "kicker": "EASY · HEALTHIER OPTION",
+  "base": "Protein shake + sugar-free instant pudding",
+  "color": "#e1cba4",
+  "bg": "#e4ecf5",
+  "speck": "#8e6b4a",
+  "type": "vanilla",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "protein"
+  ],
+  "prep": 5,
+  "items": [
+   [
+    "shake",
+    1.25,
+    "cup"
+   ],
+   [
+    "puddingSf",
+    5,
+    "g"
+   ],
+   [
+    "raspberry",
+    0.5,
+    "cup"
+   ]
+  ],
+  "mix": [],
+  "source": "protein",
+  "program": "LITE ICE CREAM",
+  "note": "Blend raspberries into the base. Seeds will remain; choose smooth seedless fruit puree if you dislike seeds.",
+  "family": "fruit",
+  "easyFirst": "Whisk the listed ready-to-drink protein shake with the dry instant pudding mix. Blend raspberries into the base. Seeds will remain; choose smooth seedless fruit puree if you dislike seeds. Keep ingredients listed under “After spinning” out of the frozen base."
+ },
+ {
+  "id": "easy-healthy-peach",
+  "name": "Easy Peaches & Cream",
+  "description": "A quick protein-shake base. Peel and pit ripe peaches, then blend completely smooth with the base.",
+  "category": "easy",
+  "easyGroup": "light",
+  "kicker": "EASY · HEALTHIER OPTION",
+  "base": "Protein shake + sugar-free instant pudding",
+  "color": "#e1cba4",
+  "bg": "#e4ecf5",
+  "speck": "#8e6b4a",
+  "type": "vanilla",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "protein"
+  ],
+  "prep": 5,
+  "items": [
+   [
+    "shake",
+    1.25,
+    "cup"
+   ],
+   [
+    "puddingSf",
+    5,
+    "g"
+   ],
+   [
+    "peach",
+    0.5,
+    "cup"
+   ]
+  ],
+  "mix": [],
+  "source": "protein",
+  "program": "LITE ICE CREAM",
+  "note": "Peel and pit ripe peaches, then blend completely smooth with the base.",
+  "family": "fruit",
+  "easyFirst": "Whisk the listed ready-to-drink protein shake with the dry instant pudding mix. Peel and pit ripe peaches, then blend completely smooth with the base. Keep ingredients listed under “After spinning” out of the frozen base."
+ },
+ {
+  "id": "easy-healthy-mango",
+  "name": "Easy Mango Cream",
+  "description": "A quick protein-shake base. Peel and pit mango before blending it completely smooth into the base.",
+  "category": "easy",
+  "easyGroup": "light",
+  "kicker": "EASY · HEALTHIER OPTION",
+  "base": "Protein shake + sugar-free instant pudding",
+  "color": "#e1cba4",
+  "bg": "#e4ecf5",
+  "speck": "#8e6b4a",
+  "type": "vanilla",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "protein"
+  ],
+  "prep": 5,
+  "items": [
+   [
+    "shake",
+    1.25,
+    "cup"
+   ],
+   [
+    "puddingSf",
+    5,
+    "g"
+   ],
+   [
+    "mangoFresh",
+    0.5,
+    "cup"
+   ]
+  ],
+  "mix": [],
+  "source": "protein",
+  "program": "LITE ICE CREAM",
+  "note": "Peel and pit mango before blending it completely smooth into the base.",
+  "family": "fruit",
+  "easyFirst": "Whisk the listed ready-to-drink protein shake with the dry instant pudding mix. Peel and pit mango before blending it completely smooth into the base. Keep ingredients listed under “After spinning” out of the frozen base."
+ },
+ {
+  "id": "easy-healthy-banana",
+  "name": "Easy Banana Cream",
+  "description": "A quick protein-shake base. Blend a ripe peeled banana into the liquid base until completely smooth.",
+  "category": "easy",
+  "easyGroup": "light",
+  "kicker": "EASY · HEALTHIER OPTION",
+  "base": "Protein shake + sugar-free instant pudding",
+  "color": "#e1cba4",
+  "bg": "#e4ecf5",
+  "speck": "#8e6b4a",
+  "type": "vanilla",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "protein"
+  ],
+  "prep": 5,
+  "items": [
+   [
+    "shake",
+    1.25,
+    "cup"
+   ],
+   [
+    "puddingSf",
+    5,
+    "g"
+   ],
+   [
+    "banana",
+    0.5,
+    "medium banana"
+   ]
+  ],
+  "mix": [],
+  "source": "protein",
+  "program": "LITE ICE CREAM",
+  "note": "Blend a ripe peeled banana into the liquid base until completely smooth.",
+  "family": "fruit",
+  "easyFirst": "Whisk the listed ready-to-drink protein shake with the dry instant pudding mix. Blend a ripe peeled banana into the liquid base until completely smooth. Keep ingredients listed under “After spinning” out of the frozen base."
+ },
+ {
+  "id": "easy-healthy-banana-cinnamon",
+  "name": "Easy Banana Cinnamon",
+  "description": "A quick protein-shake base. Blend a ripe peeled banana and cinnamon completely smooth into the base.",
+  "category": "easy",
+  "easyGroup": "light",
+  "kicker": "EASY · HEALTHIER OPTION",
+  "base": "Protein shake + sugar-free instant pudding",
+  "color": "#e1cba4",
+  "bg": "#e4ecf5",
+  "speck": "#8e6b4a",
+  "type": "vanilla",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "protein"
+  ],
+  "prep": 5,
+  "items": [
+   [
+    "shake",
+    1.25,
+    "cup"
+   ],
+   [
+    "puddingSf",
+    5,
+    "g"
+   ],
+   [
+    "banana",
+    0.5,
+    "medium banana"
+   ],
+   [
+    "cinnamon",
+    0.25,
+    "tsp"
+   ]
+  ],
+  "mix": [],
+  "source": "protein",
+  "program": "LITE ICE CREAM",
+  "note": "Blend a ripe peeled banana and cinnamon completely smooth into the base.",
+  "family": "fruit",
+  "easyFirst": "Whisk the listed ready-to-drink protein shake with the dry instant pudding mix. Blend a ripe peeled banana and cinnamon completely smooth into the base. Keep ingredients listed under “After spinning” out of the frozen base."
+ },
+ {
+  "id": "easy-healthy-strawberry-banana",
+  "name": "Easy Strawberry Banana",
+  "description": "A quick protein-shake base. Hull berries, peel banana, and blend everything in the base completely smooth.",
+  "category": "easy",
+  "easyGroup": "light",
+  "kicker": "EASY · HEALTHIER OPTION",
+  "base": "Protein shake + sugar-free instant pudding",
+  "color": "#e1cba4",
+  "bg": "#e4ecf5",
+  "speck": "#8e6b4a",
+  "type": "vanilla",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "protein"
+  ],
+  "prep": 5,
+  "items": [
+   [
+    "shake",
+    1.25,
+    "cup"
+   ],
+   [
+    "puddingSf",
+    5,
+    "g"
+   ],
+   [
+    "strawberry",
+    0.25,
+    "cup"
+   ],
+   [
+    "banana",
+    0.5,
+    "medium banana"
+   ]
+  ],
+  "mix": [],
+  "source": "protein",
+  "program": "LITE ICE CREAM",
+  "note": "Hull berries, peel banana, and blend everything in the base completely smooth.",
+  "family": "fruit",
+  "easyFirst": "Whisk the listed ready-to-drink protein shake with the dry instant pudding mix. Hull berries, peel banana, and blend everything in the base completely smooth. Keep ingredients listed under “After spinning” out of the frozen base."
+ },
+ {
+  "id": "easy-healthy-blueberry-lemon",
+  "name": "Easy Blueberry Lemon",
+  "description": "A quick protein-shake base. Blend blueberries and fine lemon zest into the base. Avoid bitter white pith.",
+  "category": "easy",
+  "easyGroup": "light",
+  "kicker": "EASY · HEALTHIER OPTION",
+  "base": "Protein shake + sugar-free instant pudding",
+  "color": "#e1cba4",
+  "bg": "#e4ecf5",
+  "speck": "#8e6b4a",
+  "type": "vanilla",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "protein"
+  ],
+  "prep": 5,
+  "items": [
+   [
+    "shake",
+    1.25,
+    "cup"
+   ],
+   [
+    "puddingSf",
+    5,
+    "g"
+   ],
+   [
+    "blueberry",
+    0.5,
+    "cup"
+   ],
+   [
+    "lemonZest",
+    0.5,
+    "tsp"
+   ]
+  ],
+  "mix": [],
+  "source": "protein",
+  "program": "LITE ICE CREAM",
+  "note": "Blend blueberries and fine lemon zest into the base. Avoid bitter white pith.",
+  "family": "fruit",
+  "easyFirst": "Whisk the listed ready-to-drink protein shake with the dry instant pudding mix. Blend blueberries and fine lemon zest into the base. Avoid bitter white pith. Keep ingredients listed under “After spinning” out of the frozen base."
+ },
+ {
+  "id": "easy-healthy-raspberry-lemon",
+  "name": "Easy Raspberry Lemon",
+  "description": "A quick protein-shake base. Blend berries and fine zest into the base. Raspberry seeds will remain.",
+  "category": "easy",
+  "easyGroup": "light",
+  "kicker": "EASY · HEALTHIER OPTION",
+  "base": "Protein shake + sugar-free instant pudding",
+  "color": "#e1cba4",
+  "bg": "#e4ecf5",
+  "speck": "#8e6b4a",
+  "type": "vanilla",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "protein"
+  ],
+  "prep": 5,
+  "items": [
+   [
+    "shake",
+    1.25,
+    "cup"
+   ],
+   [
+    "puddingSf",
+    5,
+    "g"
+   ],
+   [
+    "raspberry",
+    0.5,
+    "cup"
+   ],
+   [
+    "lemonZest",
+    0.5,
+    "tsp"
+   ]
+  ],
+  "mix": [],
+  "source": "protein",
+  "program": "LITE ICE CREAM",
+  "note": "Blend berries and fine zest into the base. Raspberry seeds will remain.",
+  "family": "fruit",
+  "easyFirst": "Whisk the listed ready-to-drink protein shake with the dry instant pudding mix. Blend berries and fine zest into the base. Raspberry seeds will remain. Keep ingredients listed under “After spinning” out of the frozen base."
+ },
+ {
+  "id": "easy-healthy-pumpkin",
+  "name": "Easy Pumpkin Spice",
+  "description": "A quick protein-shake base. Use plain pumpkin puree, not pumpkin pie filling. Whisk or blend until smooth.",
+  "category": "easy",
+  "easyGroup": "light",
+  "kicker": "EASY · HEALTHIER OPTION",
+  "base": "Protein shake + sugar-free instant pudding",
+  "color": "#e1cba4",
+  "bg": "#e4ecf5",
+  "speck": "#8e6b4a",
+  "type": "vanilla",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "protein"
+  ],
+  "prep": 3,
+  "items": [
+   [
+    "shake",
+    1.5,
+    "cup"
+   ],
+   [
+    "puddingSf",
+    5,
+    "g"
+   ],
+   [
+    "pumpkin",
+    0.25,
+    "cup"
+   ],
+   [
+    "pumpkinSpice",
+    0.5,
+    "tsp"
+   ]
+  ],
+  "mix": [],
+  "source": "protein",
+  "program": "LITE ICE CREAM",
+  "note": "Use plain pumpkin puree, not pumpkin pie filling. Whisk or blend until smooth.",
+  "family": "dessert",
+  "easyFirst": "Whisk the listed ready-to-drink protein shake with the dry instant pudding mix. Use plain pumpkin puree, not pumpkin pie filling. Whisk or blend until smooth. Keep ingredients listed under “After spinning” out of the frozen base."
+ },
+ {
+  "id": "easy-healthy-apple",
+  "name": "Easy Apple Cinnamon",
+  "description": "A quick protein-shake base. Use smooth unsweetened applesauce, not raw apple chunks. Whisk it evenly into the base.",
+  "category": "easy",
+  "easyGroup": "light",
+  "kicker": "EASY · HEALTHIER OPTION",
+  "base": "Protein shake + sugar-free instant pudding",
+  "color": "#e1cba4",
+  "bg": "#e4ecf5",
+  "speck": "#8e6b4a",
+  "type": "vanilla",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "protein"
+  ],
+  "prep": 3,
+  "items": [
+   [
+    "shake",
+    1.5,
+    "cup"
+   ],
+   [
+    "puddingSf",
+    5,
+    "g"
+   ],
+   [
+    "applesauce",
+    0.25,
+    "cup"
+   ],
+   [
+    "cinnamon",
+    0.5,
+    "tsp"
+   ]
+  ],
+  "mix": [],
+  "source": "protein",
+  "program": "LITE ICE CREAM",
+  "note": "Use smooth unsweetened applesauce, not raw apple chunks. Whisk it evenly into the base.",
+  "family": "dessert",
+  "easyFirst": "Whisk the listed ready-to-drink protein shake with the dry instant pudding mix. Use smooth unsweetened applesauce, not raw apple chunks. Whisk it evenly into the base. Keep ingredients listed under “After spinning” out of the frozen base."
+ },
+ {
+  "id": "easy-healthy-mocha",
+  "name": "Easy Mocha",
+  "description": "A quick protein-shake base. Dissolve instant coffee in a little shake and whisk cocoa smooth before freezing.",
+  "category": "easy",
+  "easyGroup": "light",
+  "kicker": "EASY · HEALTHIER OPTION",
+  "base": "Protein shake + sugar-free instant pudding",
+  "color": "#e1cba4",
+  "bg": "#e4ecf5",
+  "speck": "#8e6b4a",
+  "type": "vanilla",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "protein"
+  ],
+  "prep": 3,
+  "items": [
+   [
+    "shake",
+    1.5,
+    "cup"
+   ],
+   [
+    "puddingSf",
+    5,
+    "g"
+   ],
+   [
+    "coffee",
+    1,
+    "tsp"
+   ],
+   [
+    "cocoa",
+    1,
+    "tbsp"
+   ]
+  ],
+  "mix": [],
+  "source": "protein",
+  "program": "LITE ICE CREAM",
+  "note": "Dissolve instant coffee in a little shake and whisk cocoa smooth before freezing.",
+  "family": "coffee",
+  "easyFirst": "Whisk the listed ready-to-drink protein shake with the dry instant pudding mix. Dissolve instant coffee in a little shake and whisk cocoa smooth before freezing. Keep ingredients listed under “After spinning” out of the frozen base."
+ },
+ {
+  "id": "easy-healthy-peanut-butter",
+  "name": "Easy Peanut Butter",
+  "description": "A quick protein-shake base. Blend smooth peanut butter into the shake and pudding. This version contains peanuts.",
+  "category": "easy",
+  "easyGroup": "light",
+  "kicker": "EASY · HEALTHIER OPTION",
+  "base": "Protein shake + sugar-free instant pudding",
+  "color": "#e1cba4",
+  "bg": "#e4ecf5",
+  "speck": "#8e6b4a",
+  "type": "vanilla",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "protein"
+  ],
+  "prep": 3,
+  "items": [
+   [
+    "shake",
+    1.5,
+    "cup"
+   ],
+   [
+    "puddingSf",
+    5,
+    "g"
+   ],
+   [
+    "pb",
+    1,
+    "tbsp"
+   ]
+  ],
+  "mix": [],
+  "source": "protein",
+  "program": "LITE ICE CREAM",
+  "note": "Blend smooth peanut butter into the shake and pudding. This version contains peanuts.",
+  "family": "nutty",
+  "easyFirst": "Whisk the listed ready-to-drink protein shake with the dry instant pudding mix. Blend smooth peanut butter into the shake and pudding. This version contains peanuts. Keep ingredients listed under “After spinning” out of the frozen base."
+ },
+ {
+  "id": "easy-healthy-chocolate-pb",
+  "name": "Easy Chocolate Peanut Butter",
+  "description": "A quick protein-shake base. Use a chocolate protein shake and blend smooth peanut butter into the base.",
+  "category": "easy",
+  "easyGroup": "light",
+  "kicker": "EASY · HEALTHIER OPTION",
+  "base": "Protein shake + sugar-free instant pudding",
+  "color": "#b58c70",
+  "bg": "#e4ecf5",
+  "speck": "#8e6b4a",
+  "type": "vanilla",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "protein"
+  ],
+  "prep": 3,
+  "items": [
+   [
+    "chocShake",
+    1.5,
+    "cup"
+   ],
+   [
+    "chocPuddingSf",
+    5,
+    "g"
+   ],
+   [
+    "pb",
+    1,
+    "tbsp"
+   ]
+  ],
+  "mix": [],
+  "source": "protein",
+  "program": "LITE ICE CREAM",
+  "note": "Use a chocolate protein shake and blend smooth peanut butter into the base.",
+  "family": "chocolate",
+  "easyFirst": "Whisk the listed ready-to-drink protein shake with the dry instant pudding mix. Use a chocolate protein shake and blend smooth peanut butter into the base. Keep ingredients listed under “After spinning” out of the frozen base."
+ },
+ {
+  "id": "easy-healthy-chocolate-banana",
+  "name": "Easy Chocolate Banana",
+  "description": "A quick protein-shake base. Peel a ripe banana and blend completely smooth into the chocolate base.",
+  "category": "easy",
+  "easyGroup": "light",
+  "kicker": "EASY · HEALTHIER OPTION",
+  "base": "Protein shake + sugar-free instant pudding",
+  "color": "#b58c70",
+  "bg": "#e4ecf5",
+  "speck": "#8e6b4a",
+  "type": "vanilla",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "protein"
+  ],
+  "prep": 5,
+  "items": [
+   [
+    "chocShake",
+    1.25,
+    "cup"
+   ],
+   [
+    "chocPuddingSf",
+    5,
+    "g"
+   ],
+   [
+    "banana",
+    0.5,
+    "medium banana"
+   ]
+  ],
+  "mix": [],
+  "source": "protein",
+  "program": "LITE ICE CREAM",
+  "note": "Peel a ripe banana and blend completely smooth into the chocolate base.",
+  "family": "chocolate",
+  "easyFirst": "Whisk the listed ready-to-drink protein shake with the dry instant pudding mix. Peel a ripe banana and blend completely smooth into the chocolate base. Keep ingredients listed under “After spinning” out of the frozen base."
+ },
+ {
+  "id": "easy-healthy-chocolate-cherry",
+  "name": "Easy Chocolate Cherry",
+  "description": "A quick protein-shake base. Remove every cherry pit; thaw frozen cherries and blend completely smooth.",
+  "category": "easy",
+  "easyGroup": "light",
+  "kicker": "EASY · HEALTHIER OPTION",
+  "base": "Protein shake + sugar-free instant pudding",
+  "color": "#b58c70",
+  "bg": "#e4ecf5",
+  "speck": "#8e6b4a",
+  "type": "vanilla",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "protein"
+  ],
+  "prep": 5,
+  "items": [
+   [
+    "chocShake",
+    1.25,
+    "cup"
+   ],
+   [
+    "chocPuddingSf",
+    5,
+    "g"
+   ],
+   [
+    "cherry",
+    0.5,
+    "cup"
+   ]
+  ],
+  "mix": [],
+  "source": "protein",
+  "program": "LITE ICE CREAM",
+  "note": "Remove every cherry pit; thaw frozen cherries and blend completely smooth.",
+  "family": "chocolate",
+  "easyFirst": "Whisk the listed ready-to-drink protein shake with the dry instant pudding mix. Remove every cherry pit; thaw frozen cherries and blend completely smooth. Keep ingredients listed under “After spinning” out of the frozen base."
+ },
+ {
+  "id": "easy-healthy-chocolate-coconut",
+  "name": "Easy Chocolate Coconut",
+  "description": "A quick protein-shake base. Whisk and freeze the chocolate base. Add shredded coconut only after the first spin.",
+  "category": "easy",
+  "easyGroup": "light",
+  "kicker": "EASY · HEALTHIER OPTION",
+  "base": "Protein shake + sugar-free instant pudding",
+  "color": "#b58c70",
+  "bg": "#e4ecf5",
+  "speck": "#8e6b4a",
+  "type": "chunks",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "protein"
+  ],
+  "prep": 3,
+  "items": [
+   [
+    "chocShake",
+    1.5,
+    "cup"
+   ],
+   [
+    "chocPuddingSf",
+    5,
+    "g"
+   ]
+  ],
+  "mix": [
+   [
+    "coconut",
+    1,
+    "tbsp"
+   ]
+  ],
+  "source": "protein",
+  "program": "LITE ICE CREAM",
+  "note": "Whisk and freeze the chocolate base. Add shredded coconut only after the first spin.",
+  "family": "chocolate",
+  "easyFirst": "Whisk the listed ready-to-drink protein shake with the dry instant pudding mix. Whisk and freeze the chocolate base. Add shredded coconut only after the first spin. Keep ingredients listed under “After spinning” out of the frozen base."
+ },
+ {
+  "id": "easy-healthy-coconut",
+  "name": "Easy Coconut Vanilla",
+  "description": "A quick protein-shake base. Whisk and freeze the vanilla base. Add shredded coconut only after the first spin.",
+  "category": "easy",
+  "easyGroup": "light",
+  "kicker": "EASY · HEALTHIER OPTION",
+  "base": "Protein shake + sugar-free instant pudding",
+  "color": "#e1cba4",
+  "bg": "#e4ecf5",
+  "speck": "#8e6b4a",
+  "type": "chunks",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "protein"
+  ],
+  "prep": 3,
+  "items": [
+   [
+    "shake",
+    1.5,
+    "cup"
+   ],
+   [
+    "puddingSf",
+    5,
+    "g"
+   ]
+  ],
+  "mix": [
+   [
+    "coconut",
+    1,
+    "tbsp"
+   ]
+  ],
+  "source": "protein",
+  "program": "LITE ICE CREAM",
+  "note": "Whisk and freeze the vanilla base. Add shredded coconut only after the first spin.",
+  "family": "nutty",
+  "easyFirst": "Whisk the listed ready-to-drink protein shake with the dry instant pudding mix. Whisk and freeze the vanilla base. Add shredded coconut only after the first spin. Keep ingredients listed under “After spinning” out of the frozen base."
+ },
+ {
+  "id": "easy-healthy-matcha",
+  "name": "Easy Matcha Vanilla",
+  "description": "A quick protein-shake base. Whisk matcha into a little of the shake until lump-free before mixing the base.",
+  "category": "easy",
+  "easyGroup": "light",
+  "kicker": "EASY · HEALTHIER OPTION",
+  "base": "Protein shake + sugar-free instant pudding",
+  "color": "#e1cba4",
+  "bg": "#e4ecf5",
+  "speck": "#8e6b4a",
+  "type": "vanilla",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "protein"
+  ],
+  "prep": 3,
+  "items": [
+   [
+    "shake",
+    1.5,
+    "cup"
+   ],
+   [
+    "puddingSf",
+    5,
+    "g"
+   ],
+   [
+    "matcha",
+    1,
+    "tsp"
+   ]
+  ],
+  "mix": [],
+  "source": "protein",
+  "program": "LITE ICE CREAM",
+  "note": "Whisk matcha into a little of the shake until lump-free before mixing the base.",
+  "family": "coffee",
+  "easyFirst": "Whisk the listed ready-to-drink protein shake with the dry instant pudding mix. Whisk matcha into a little of the shake until lump-free before mixing the base. Keep ingredients listed under “After spinning” out of the frozen base."
+ },
+ {
+  "id": "easy-healthy-chai",
+  "name": "Easy Chai Vanilla",
+  "description": "A quick protein-shake base. Whisk the three spices evenly into the shake and pudding; do not add extra water.",
+  "category": "easy",
+  "easyGroup": "light",
+  "kicker": "EASY · HEALTHIER OPTION",
+  "base": "Protein shake + sugar-free instant pudding",
+  "color": "#e1cba4",
+  "bg": "#e4ecf5",
+  "speck": "#8e6b4a",
+  "type": "vanilla",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "protein"
+  ],
+  "prep": 3,
+  "items": [
+   [
+    "shake",
+    1.5,
+    "cup"
+   ],
+   [
+    "puddingSf",
+    5,
+    "g"
+   ],
+   [
+    "cinnamon",
+    0.25,
+    "tsp"
+   ],
+   [
+    "ginger",
+    0.125,
+    "tsp"
+   ],
+   [
+    "cardamom",
+    0.125,
+    "tsp"
+   ]
+  ],
+  "mix": [],
+  "source": "protein",
+  "program": "LITE ICE CREAM",
+  "note": "Whisk the three spices evenly into the shake and pudding; do not add extra water.",
+  "family": "coffee",
+  "easyFirst": "Whisk the listed ready-to-drink protein shake with the dry instant pudding mix. Whisk the three spices evenly into the shake and pudding; do not add extra water. Keep ingredients listed under “After spinning” out of the frozen base."
+ },
+ {
+  "id": "easy-healthy-orange",
+  "name": "Easy Orange Cream",
+  "description": "A quick protein-shake base. Use orange extract and fine zest; avoid adding a large amount of acidic juice.",
+  "category": "easy",
+  "easyGroup": "light",
+  "kicker": "EASY · HEALTHIER OPTION",
+  "base": "Protein shake + sugar-free instant pudding",
+  "color": "#e1cba4",
+  "bg": "#e4ecf5",
+  "speck": "#8e6b4a",
+  "type": "vanilla",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "protein"
+  ],
+  "prep": 3,
+  "items": [
+   [
+    "shake",
+    1.5,
+    "cup"
+   ],
+   [
+    "puddingSf",
+    5,
+    "g"
+   ],
+   [
+    "orangeExtract",
+    0.25,
+    "tsp"
+   ],
+   [
+    "orangeZest",
+    1,
+    "tsp"
+   ]
+  ],
+  "mix": [],
+  "source": "protein",
+  "program": "LITE ICE CREAM",
+  "note": "Use orange extract and fine zest; avoid adding a large amount of acidic juice.",
+  "family": "fruit",
+  "easyFirst": "Whisk the listed ready-to-drink protein shake with the dry instant pudding mix. Use orange extract and fine zest; avoid adding a large amount of acidic juice. Keep ingredients listed under “After spinning” out of the frozen base."
+ },
+ {
+  "id": "easy-healthy-lemon-cheesecake",
+  "name": "Easy Lemon Cheesecake",
+  "description": "A quick protein-shake base. Use sugar-free cheesecake instant pudding mix, plus fine lemon zest and extract.",
+  "category": "easy",
+  "easyGroup": "light",
+  "kicker": "EASY · HEALTHIER OPTION",
+  "base": "Protein shake + sugar-free instant pudding",
+  "color": "#e1cba4",
+  "bg": "#e4ecf5",
+  "speck": "#8e6b4a",
+  "type": "vanilla",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "protein"
+  ],
+  "prep": 3,
+  "items": [
+   [
+    "shake",
+    1.5,
+    "cup"
+   ],
+   [
+    "cheesecakePuddingSf",
+    5,
+    "g"
+   ],
+   [
+    "lemonZest",
+    1,
+    "tsp"
+   ],
+   [
+    "lemonExtract",
+    0.125,
+    "tsp"
+   ]
+  ],
+  "mix": [],
+  "source": "protein",
+  "program": "LITE ICE CREAM",
+  "note": "Use sugar-free cheesecake instant pudding mix, plus fine lemon zest and extract.",
+  "family": "dessert",
+  "easyFirst": "Whisk the listed ready-to-drink protein shake with the dry instant pudding mix. Use sugar-free cheesecake instant pudding mix, plus fine lemon zest and extract. Keep ingredients listed under “After spinning” out of the frozen base."
+ },
+ {
+  "id": "easy-treat-vanilla",
+  "name": "Easy Rich Vanilla",
+  "description": "A simple whole-milk-and-cream vanilla scoop.",
+  "category": "easy",
+  "easyGroup": "treat",
+  "kicker": "EASY · TREAT YOURSELF",
+  "base": "Whole milk + cream + instant pudding",
+  "color": "#ddc49c",
+  "bg": "#eee4df",
+  "speck": "#805b43",
+  "type": "vanilla",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "rich"
+  ],
+  "prep": 5,
+  "items": [
+   [
+    "whole",
+    1,
+    "cup"
+   ],
+   [
+    "cream",
+    0.5,
+    "cup"
+   ],
+   [
+    "sugar",
+    3,
+    "tbsp"
+   ],
+   [
+    "pudding",
+    1,
+    "tbsp"
+   ]
+  ],
+  "mix": [],
+  "source": "pudding",
+  "program": "ICE CREAM",
+  "note": "Whisk this base by hand; there is no cooking or cream cheese to soften.",
+  "family": "dessert",
+  "easyFirst": "Whisk the whole milk, sugar and dry instant pudding mix until smooth and the sugar dissolves, then whisk in the heavy cream. Do not add any listed mix-ins yet."
+ },
+ {
+  "id": "easy-treat-banana-pudding",
+  "name": "Easy Classic Banana Pudding",
+  "description": "Banana cream pudding flavor with vanilla wafer crunch.",
+  "category": "easy",
+  "easyGroup": "treat",
+  "kicker": "EASY · TREAT YOURSELF",
+  "base": "Whole milk + cream + instant pudding",
+  "color": "#ddc49c",
+  "bg": "#eee4df",
+  "speck": "#805b43",
+  "type": "chunks",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "rich"
+  ],
+  "prep": 5,
+  "items": [
+   [
+    "whole",
+    1,
+    "cup"
+   ],
+   [
+    "cream",
+    0.5,
+    "cup"
+   ],
+   [
+    "sugar",
+    3,
+    "tbsp"
+   ],
+   [
+    "bananaPudding",
+    1,
+    "tbsp"
+   ]
+  ],
+  "mix": [
+   [
+    "wafer",
+    4,
+    "cookies"
+   ]
+  ],
+  "source": "pudding",
+  "program": "ICE CREAM",
+  "note": "Whisk this base by hand; there is no cooking or cream cheese to soften. Break cookies or candy into small pieces and add them only after spinning. Cereal is best folded in by hand just before serving.",
+  "family": "dessert",
+  "easyFirst": "Whisk the whole milk, sugar and dry instant pudding mix until smooth and the sugar dissolves, then whisk in the heavy cream. Do not add any listed mix-ins yet."
+ },
+ {
+  "id": "easy-treat-cookies",
+  "name": "Easy Rich Cookies & Cream",
+  "description": "Vanilla cream with chocolate sandwich cookies.",
+  "category": "easy",
+  "easyGroup": "treat",
+  "kicker": "EASY · TREAT YOURSELF",
+  "base": "Whole milk + cream + instant pudding",
+  "color": "#ddc49c",
+  "bg": "#eee4df",
+  "speck": "#805b43",
+  "type": "chunks",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "rich"
+  ],
+  "prep": 5,
+  "items": [
+   [
+    "whole",
+    1,
+    "cup"
+   ],
+   [
+    "cream",
+    0.5,
+    "cup"
+   ],
+   [
+    "sugar",
+    3,
+    "tbsp"
+   ],
+   [
+    "pudding",
+    1,
+    "tbsp"
+   ]
+  ],
+  "mix": [
+   [
+    "oreo",
+    3,
+    "cookies"
+   ]
+  ],
+  "source": "pudding",
+  "program": "ICE CREAM",
+  "note": "Whisk this base by hand; there is no cooking or cream cheese to soften. Break cookies or candy into small pieces and add them only after spinning. Cereal is best folded in by hand just before serving.",
+  "family": "dessert",
+  "easyFirst": "Whisk the whole milk, sugar and dry instant pudding mix until smooth and the sugar dissolves, then whisk in the heavy cream. Do not add any listed mix-ins yet."
+ },
+ {
+  "id": "easy-treat-reeses",
+  "name": "Easy Rich Reese’s Vanilla",
+  "description": "A rich vanilla base with chopped Reese’s cups.",
+  "category": "easy",
+  "easyGroup": "treat",
+  "kicker": "EASY · TREAT YOURSELF",
+  "base": "Whole milk + cream + instant pudding",
+  "color": "#ddc49c",
+  "bg": "#eee4df",
+  "speck": "#805b43",
+  "type": "chunks",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "rich"
+  ],
+  "prep": 5,
+  "items": [
+   [
+    "whole",
+    1,
+    "cup"
+   ],
+   [
+    "cream",
+    0.5,
+    "cup"
+   ],
+   [
+    "sugar",
+    3,
+    "tbsp"
+   ],
+   [
+    "pudding",
+    1,
+    "tbsp"
+   ]
+  ],
+  "mix": [
+   [
+    "reeses",
+    2,
+    "regular-size candy cups"
+   ]
+  ],
+  "source": "pudding",
+  "program": "ICE CREAM",
+  "note": "Whisk this base by hand; there is no cooking or cream cheese to soften. Break cookies or candy into small pieces and add them only after spinning. Cereal is best folded in by hand just before serving.",
+  "family": "dessert",
+  "easyFirst": "Whisk the whole milk, sugar and dry instant pudding mix until smooth and the sugar dissolves, then whisk in the heavy cream. Do not add any listed mix-ins yet."
+ },
+ {
+  "id": "easy-treat-biscoff",
+  "name": "Easy Biscoff Crunch",
+  "description": "Vanilla cream with spiced cookie pieces.",
+  "category": "easy",
+  "easyGroup": "treat",
+  "kicker": "EASY · TREAT YOURSELF",
+  "base": "Whole milk + cream + instant pudding",
+  "color": "#ddc49c",
+  "bg": "#eee4df",
+  "speck": "#805b43",
+  "type": "chunks",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "rich"
+  ],
+  "prep": 5,
+  "items": [
+   [
+    "whole",
+    1,
+    "cup"
+   ],
+   [
+    "cream",
+    0.5,
+    "cup"
+   ],
+   [
+    "sugar",
+    3,
+    "tbsp"
+   ],
+   [
+    "pudding",
+    1,
+    "tbsp"
+   ]
+  ],
+  "mix": [
+   [
+    "biscoff",
+    3,
+    "cookies"
+   ]
+  ],
+  "source": "pudding",
+  "program": "ICE CREAM",
+  "note": "Whisk this base by hand; there is no cooking or cream cheese to soften. Break cookies or candy into small pieces and add them only after spinning. Cereal is best folded in by hand just before serving.",
+  "family": "dessert",
+  "easyFirst": "Whisk the whole milk, sugar and dry instant pudding mix until smooth and the sugar dissolves, then whisk in the heavy cream. Do not add any listed mix-ins yet."
+ },
+ {
+  "id": "easy-treat-cookie-butter",
+  "name": "Easy Rich Cookie Butter",
+  "description": "A rich vanilla base with a cookie butter ribbon.",
+  "category": "easy",
+  "easyGroup": "treat",
+  "kicker": "EASY · TREAT YOURSELF",
+  "base": "Whole milk + cream + instant pudding",
+  "color": "#ddc49c",
+  "bg": "#eee4df",
+  "speck": "#805b43",
+  "type": "chunks",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "rich"
+  ],
+  "prep": 5,
+  "items": [
+   [
+    "whole",
+    1,
+    "cup"
+   ],
+   [
+    "cream",
+    0.5,
+    "cup"
+   ],
+   [
+    "sugar",
+    3,
+    "tbsp"
+   ],
+   [
+    "pudding",
+    1,
+    "tbsp"
+   ]
+  ],
+  "mix": [
+   [
+    "spread",
+    1,
+    "tbsp"
+   ]
+  ],
+  "source": "pudding",
+  "program": "ICE CREAM",
+  "note": "Whisk this base by hand; there is no cooking or cream cheese to soften. Fold the smooth spread or sauce into the ice cream by hand after spinning.",
+  "family": "dessert",
+  "easyFirst": "Whisk the whole milk, sugar and dry instant pudding mix until smooth and the sugar dissolves, then whisk in the heavy cream. Do not add any listed mix-ins yet."
+ },
+ {
+  "id": "easy-treat-brownie",
+  "name": "Easy Rich Chocolate Brownie",
+  "description": "Chocolate pudding flavor with fully baked brownie bites.",
+  "category": "easy",
+  "easyGroup": "treat",
+  "kicker": "EASY · TREAT YOURSELF",
+  "base": "Whole milk + cream + instant pudding",
+  "color": "#ae846b",
+  "bg": "#eee4df",
+  "speck": "#805b43",
+  "type": "chunks",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "rich"
+  ],
+  "prep": 5,
+  "items": [
+   [
+    "whole",
+    1,
+    "cup"
+   ],
+   [
+    "cream",
+    0.5,
+    "cup"
+   ],
+   [
+    "sugar",
+    3,
+    "tbsp"
+   ],
+   [
+    "regularChocPudding",
+    1,
+    "tbsp"
+   ]
+  ],
+  "mix": [
+   [
+    "brownie",
+    0.25,
+    "cup"
+   ]
+  ],
+  "source": "pudding",
+  "program": "ICE CREAM",
+  "note": "Whisk this base by hand; there is no cooking or cream cheese to soften. Break cookies or candy into small pieces and add them only after spinning. Cereal is best folded in by hand just before serving. Use fully baked brownies, not raw batter.",
+  "family": "chocolate",
+  "easyFirst": "Whisk the whole milk, sugar and dry instant pudding mix until smooth and the sugar dissolves, then whisk in the heavy cream. Do not add any listed mix-ins yet."
+ },
+ {
+  "id": "easy-treat-toffee",
+  "name": "Easy Vanilla Toffee",
+  "description": "Creamy vanilla with little toffee pieces.",
+  "category": "easy",
+  "easyGroup": "treat",
+  "kicker": "EASY · TREAT YOURSELF",
+  "base": "Whole milk + cream + instant pudding",
+  "color": "#ddc49c",
+  "bg": "#eee4df",
+  "speck": "#805b43",
+  "type": "chunks",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "rich"
+  ],
+  "prep": 5,
+  "items": [
+   [
+    "whole",
+    1,
+    "cup"
+   ],
+   [
+    "cream",
+    0.5,
+    "cup"
+   ],
+   [
+    "sugar",
+    3,
+    "tbsp"
+   ],
+   [
+    "pudding",
+    1,
+    "tbsp"
+   ]
+  ],
+  "mix": [
+   [
+    "toffee",
+    2,
+    "tbsp"
+   ]
+  ],
+  "source": "pudding",
+  "program": "ICE CREAM",
+  "note": "Whisk this base by hand; there is no cooking or cream cheese to soften. Break cookies or candy into small pieces and add them only after spinning. Cereal is best folded in by hand just before serving.",
+  "family": "dessert",
+  "easyFirst": "Whisk the whole milk, sugar and dry instant pudding mix until smooth and the sugar dissolves, then whisk in the heavy cream. Do not add any listed mix-ins yet."
+ },
+ {
+  "id": "easy-treat-pistachio",
+  "name": "Easy Pistachio Crunch",
+  "description": "Pistachio pudding flavor with chopped pistachios.",
+  "category": "easy",
+  "easyGroup": "treat",
+  "kicker": "EASY · TREAT YOURSELF",
+  "base": "Whole milk + cream + instant pudding",
+  "color": "#ddc49c",
+  "bg": "#eee4df",
+  "speck": "#805b43",
+  "type": "chunks",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "rich"
+  ],
+  "prep": 5,
+  "items": [
+   [
+    "whole",
+    1,
+    "cup"
+   ],
+   [
+    "cream",
+    0.5,
+    "cup"
+   ],
+   [
+    "sugar",
+    3,
+    "tbsp"
+   ],
+   [
+    "regularPistachioPudding",
+    1,
+    "tbsp"
+   ]
+  ],
+  "mix": [
+   [
+    "pistachio",
+    2,
+    "tbsp"
+   ]
+  ],
+  "source": "pudding",
+  "program": "ICE CREAM",
+  "note": "Whisk this base by hand; there is no cooking or cream cheese to soften. Break cookies or candy into small pieces and add them only after spinning. Cereal is best folded in by hand just before serving.",
+  "family": "dessert",
+  "easyFirst": "Whisk the whole milk, sugar and dry instant pudding mix until smooth and the sugar dissolves, then whisk in the heavy cream. Do not add any listed mix-ins yet."
+ },
+ {
+  "id": "easy-treat-butterscotch",
+  "name": "Easy Butterscotch Crunch",
+  "description": "Butterscotch pudding flavor with toffee pieces.",
+  "category": "easy",
+  "easyGroup": "treat",
+  "kicker": "EASY · TREAT YOURSELF",
+  "base": "Whole milk + cream + instant pudding",
+  "color": "#ddc49c",
+  "bg": "#eee4df",
+  "speck": "#805b43",
+  "type": "chunks",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "rich"
+  ],
+  "prep": 5,
+  "items": [
+   [
+    "whole",
+    1,
+    "cup"
+   ],
+   [
+    "cream",
+    0.5,
+    "cup"
+   ],
+   [
+    "sugar",
+    3,
+    "tbsp"
+   ],
+   [
+    "regularButterscotchPudding",
+    1,
+    "tbsp"
+   ]
+  ],
+  "mix": [
+   [
+    "toffee",
+    2,
+    "tbsp"
+   ]
+  ],
+  "source": "pudding",
+  "program": "ICE CREAM",
+  "note": "Whisk this base by hand; there is no cooking or cream cheese to soften. Break cookies or candy into small pieces and add them only after spinning. Cereal is best folded in by hand just before serving.",
+  "family": "dessert",
+  "easyFirst": "Whisk the whole milk, sugar and dry instant pudding mix until smooth and the sugar dissolves, then whisk in the heavy cream. Do not add any listed mix-ins yet."
+ },
+ {
+  "id": "easy-treat-strawberry",
+  "name": "Easy Strawberry Jam Swirl",
+  "description": "Vanilla cream with a strawberry jam ribbon.",
+  "category": "easy",
+  "easyGroup": "treat",
+  "kicker": "EASY · TREAT YOURSELF",
+  "base": "Whole milk + cream + instant pudding",
+  "color": "#ddc49c",
+  "bg": "#eee4df",
+  "speck": "#805b43",
+  "type": "chunks",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "rich"
+  ],
+  "prep": 5,
+  "items": [
+   [
+    "whole",
+    1,
+    "cup"
+   ],
+   [
+    "cream",
+    0.5,
+    "cup"
+   ],
+   [
+    "sugar",
+    3,
+    "tbsp"
+   ],
+   [
+    "pudding",
+    1,
+    "tbsp"
+   ]
+  ],
+  "mix": [
+   [
+    "jam",
+    1,
+    "tbsp"
+   ]
+  ],
+  "source": "pudding",
+  "program": "ICE CREAM",
+  "note": "Whisk this base by hand; there is no cooking or cream cheese to soften. Fold the smooth spread or sauce into the ice cream by hand after spinning.",
+  "family": "dessert",
+  "easyFirst": "Whisk the whole milk, sugar and dry instant pudding mix until smooth and the sugar dissolves, then whisk in the heavy cream. Do not add any listed mix-ins yet."
+ },
+ {
+  "id": "easy-treat-raspberry",
+  "name": "Easy Raspberry Jam Swirl",
+  "description": "Vanilla cream with a raspberry jam ribbon.",
+  "category": "easy",
+  "easyGroup": "treat",
+  "kicker": "EASY · TREAT YOURSELF",
+  "base": "Whole milk + cream + instant pudding",
+  "color": "#ddc49c",
+  "bg": "#eee4df",
+  "speck": "#805b43",
+  "type": "chunks",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "rich"
+  ],
+  "prep": 5,
+  "items": [
+   [
+    "whole",
+    1,
+    "cup"
+   ],
+   [
+    "cream",
+    0.5,
+    "cup"
+   ],
+   [
+    "sugar",
+    3,
+    "tbsp"
+   ],
+   [
+    "pudding",
+    1,
+    "tbsp"
+   ]
+  ],
+  "mix": [
+   [
+    "raspJam",
+    1,
+    "tbsp"
+   ]
+  ],
+  "source": "pudding",
+  "program": "ICE CREAM",
+  "note": "Whisk this base by hand; there is no cooking or cream cheese to soften. Fold the smooth spread or sauce into the ice cream by hand after spinning.",
+  "family": "dessert",
+  "easyFirst": "Whisk the whole milk, sugar and dry instant pudding mix until smooth and the sugar dissolves, then whisk in the heavy cream. Do not add any listed mix-ins yet."
+ },
+ {
+  "id": "easy-treat-blueberry",
+  "name": "Easy Blueberry Jam Swirl",
+  "description": "Vanilla cream with a blueberry jam ribbon.",
+  "category": "easy",
+  "easyGroup": "treat",
+  "kicker": "EASY · TREAT YOURSELF",
+  "base": "Whole milk + cream + instant pudding",
+  "color": "#ddc49c",
+  "bg": "#eee4df",
+  "speck": "#805b43",
+  "type": "chunks",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "rich"
+  ],
+  "prep": 5,
+  "items": [
+   [
+    "whole",
+    1,
+    "cup"
+   ],
+   [
+    "cream",
+    0.5,
+    "cup"
+   ],
+   [
+    "sugar",
+    3,
+    "tbsp"
+   ],
+   [
+    "pudding",
+    1,
+    "tbsp"
+   ]
+  ],
+  "mix": [
+   [
+    "blueJam",
+    1,
+    "tbsp"
+   ]
+  ],
+  "source": "pudding",
+  "program": "ICE CREAM",
+  "note": "Whisk this base by hand; there is no cooking or cream cheese to soften. Fold the smooth spread or sauce into the ice cream by hand after spinning.",
+  "family": "dessert",
+  "easyFirst": "Whisk the whole milk, sugar and dry instant pudding mix until smooth and the sugar dissolves, then whisk in the heavy cream. Do not add any listed mix-ins yet."
+ },
+ {
+  "id": "easy-treat-hazelnut",
+  "name": "Easy Chocolate Hazelnut",
+  "description": "Chocolate cream with a chocolate hazelnut swirl.",
+  "category": "easy",
+  "easyGroup": "treat",
+  "kicker": "EASY · TREAT YOURSELF",
+  "base": "Whole milk + cream + instant pudding",
+  "color": "#ae846b",
+  "bg": "#eee4df",
+  "speck": "#805b43",
+  "type": "chunks",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "rich"
+  ],
+  "prep": 5,
+  "items": [
+   [
+    "whole",
+    1,
+    "cup"
+   ],
+   [
+    "cream",
+    0.5,
+    "cup"
+   ],
+   [
+    "sugar",
+    3,
+    "tbsp"
+   ],
+   [
+    "regularChocPudding",
+    1,
+    "tbsp"
+   ]
+  ],
+  "mix": [
+   [
+    "nutella",
+    1,
+    "tbsp"
+   ]
+  ],
+  "source": "pudding",
+  "program": "ICE CREAM",
+  "note": "Whisk this base by hand; there is no cooking or cream cheese to soften. Fold the smooth spread or sauce into the ice cream by hand after spinning.",
+  "family": "chocolate",
+  "easyFirst": "Whisk the whole milk, sugar and dry instant pudding mix until smooth and the sugar dissolves, then whisk in the heavy cream. Do not add any listed mix-ins yet."
+ },
+ {
+  "id": "easy-treat-chocolate-pb",
+  "name": "Easy Rich Chocolate Peanut Butter",
+  "description": "Chocolate cream with smooth peanut butter.",
+  "category": "easy",
+  "easyGroup": "treat",
+  "kicker": "EASY · TREAT YOURSELF",
+  "base": "Whole milk + cream + instant pudding",
+  "color": "#ae846b",
+  "bg": "#eee4df",
+  "speck": "#805b43",
+  "type": "chunks",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "rich"
+  ],
+  "prep": 5,
+  "items": [
+   [
+    "whole",
+    1,
+    "cup"
+   ],
+   [
+    "cream",
+    0.5,
+    "cup"
+   ],
+   [
+    "sugar",
+    3,
+    "tbsp"
+   ],
+   [
+    "regularChocPudding",
+    1,
+    "tbsp"
+   ]
+  ],
+  "mix": [
+   [
+    "pb",
+    1,
+    "tbsp"
+   ]
+  ],
+  "source": "pudding",
+  "program": "ICE CREAM",
+  "note": "Whisk this base by hand; there is no cooking or cream cheese to soften. Fold the smooth spread or sauce into the ice cream by hand after spinning.",
+  "family": "chocolate",
+  "easyFirst": "Whisk the whole milk, sugar and dry instant pudding mix until smooth and the sugar dissolves, then whisk in the heavy cream. Do not add any listed mix-ins yet."
+ },
+ {
+  "id": "easy-treat-golden-oreo",
+  "name": "Easy Golden Cookie Cream",
+  "description": "Vanilla cream with golden sandwich cookies.",
+  "category": "easy",
+  "easyGroup": "treat",
+  "kicker": "EASY · TREAT YOURSELF",
+  "base": "Whole milk + cream + instant pudding",
+  "color": "#ddc49c",
+  "bg": "#eee4df",
+  "speck": "#805b43",
+  "type": "chunks",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "rich"
+  ],
+  "prep": 5,
+  "items": [
+   [
+    "whole",
+    1,
+    "cup"
+   ],
+   [
+    "cream",
+    0.5,
+    "cup"
+   ],
+   [
+    "sugar",
+    3,
+    "tbsp"
+   ],
+   [
+    "pudding",
+    1,
+    "tbsp"
+   ]
+  ],
+  "mix": [
+   [
+    "goldOreo",
+    3,
+    "cookies"
+   ]
+  ],
+  "source": "pudding",
+  "program": "ICE CREAM",
+  "note": "Whisk this base by hand; there is no cooking or cream cheese to soften. Break cookies or candy into small pieces and add them only after spinning. Cereal is best folded in by hand just before serving.",
+  "family": "dessert",
+  "easyFirst": "Whisk the whole milk, sugar and dry instant pudding mix until smooth and the sugar dissolves, then whisk in the heavy cream. Do not add any listed mix-ins yet."
+ },
+ {
+  "id": "easy-treat-cinnamon-cereal",
+  "name": "Easy Cinnamon Cereal Crunch",
+  "description": "Vanilla cream with cinnamon cereal pieces.",
+  "category": "easy",
+  "easyGroup": "treat",
+  "kicker": "EASY · TREAT YOURSELF",
+  "base": "Whole milk + cream + instant pudding",
+  "color": "#ddc49c",
+  "bg": "#eee4df",
+  "speck": "#805b43",
+  "type": "chunks",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "rich"
+  ],
+  "prep": 5,
+  "items": [
+   [
+    "whole",
+    1,
+    "cup"
+   ],
+   [
+    "cream",
+    0.5,
+    "cup"
+   ],
+   [
+    "sugar",
+    3,
+    "tbsp"
+   ],
+   [
+    "pudding",
+    1,
+    "tbsp"
+   ]
+  ],
+  "mix": [
+   [
+    "cereal",
+    0.25,
+    "cup"
+   ]
+  ],
+  "source": "pudding",
+  "program": "ICE CREAM",
+  "note": "Whisk this base by hand; there is no cooking or cream cheese to soften. Break cookies or candy into small pieces and add them only after spinning. Cereal is best folded in by hand just before serving.",
+  "family": "dessert",
+  "easyFirst": "Whisk the whole milk, sugar and dry instant pudding mix until smooth and the sugar dissolves, then whisk in the heavy cream. Do not add any listed mix-ins yet."
+ },
+ {
+  "id": "easy-treat-fruity-cereal",
+  "name": "Easy Fruity Cereal Crunch",
+  "description": "Vanilla cream with colorful fruity cereal.",
+  "category": "easy",
+  "easyGroup": "treat",
+  "kicker": "EASY · TREAT YOURSELF",
+  "base": "Whole milk + cream + instant pudding",
+  "color": "#ddc49c",
+  "bg": "#eee4df",
+  "speck": "#805b43",
+  "type": "chunks",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "rich"
+  ],
+  "prep": 5,
+  "items": [
+   [
+    "whole",
+    1,
+    "cup"
+   ],
+   [
+    "cream",
+    0.5,
+    "cup"
+   ],
+   [
+    "sugar",
+    3,
+    "tbsp"
+   ],
+   [
+    "pudding",
+    1,
+    "tbsp"
+   ]
+  ],
+  "mix": [
+   [
+    "fruityCereal",
+    0.25,
+    "cup"
+   ]
+  ],
+  "source": "pudding",
+  "program": "ICE CREAM",
+  "note": "Whisk this base by hand; there is no cooking or cream cheese to soften. Break cookies or candy into small pieces and add them only after spinning. Cereal is best folded in by hand just before serving.",
+  "family": "dessert",
+  "easyFirst": "Whisk the whole milk, sugar and dry instant pudding mix until smooth and the sugar dissolves, then whisk in the heavy cream. Do not add any listed mix-ins yet."
+ },
+ {
+  "id": "easy-treat-snickers",
+  "name": "Easy Snickers Cream",
+  "description": "Vanilla cream with chopped peanut-caramel candy.",
+  "category": "easy",
+  "easyGroup": "treat",
+  "kicker": "EASY · TREAT YOURSELF",
+  "base": "Whole milk + cream + instant pudding",
+  "color": "#ddc49c",
+  "bg": "#eee4df",
+  "speck": "#805b43",
+  "type": "chunks",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "rich"
+  ],
+  "prep": 5,
+  "items": [
+   [
+    "whole",
+    1,
+    "cup"
+   ],
+   [
+    "cream",
+    0.5,
+    "cup"
+   ],
+   [
+    "sugar",
+    3,
+    "tbsp"
+   ],
+   [
+    "pudding",
+    1,
+    "tbsp"
+   ]
+  ],
+  "mix": [
+   [
+    "snickers",
+    0.25,
+    "cup"
+   ]
+  ],
+  "source": "pudding",
+  "program": "ICE CREAM",
+  "note": "Whisk this base by hand; there is no cooking or cream cheese to soften. Break cookies or candy into small pieces and add them only after spinning. Cereal is best folded in by hand just before serving.",
+  "family": "dessert",
+  "easyFirst": "Whisk the whole milk, sugar and dry instant pudding mix until smooth and the sugar dissolves, then whisk in the heavy cream. Do not add any listed mix-ins yet."
+ },
+ {
+  "id": "easy-treat-twix",
+  "name": "Easy Twix Cookie Cream",
+  "description": "Vanilla cream with chocolate caramel cookie candy.",
+  "category": "easy",
+  "easyGroup": "treat",
+  "kicker": "EASY · TREAT YOURSELF",
+  "base": "Whole milk + cream + instant pudding",
+  "color": "#ddc49c",
+  "bg": "#eee4df",
+  "speck": "#805b43",
+  "type": "chunks",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "rich"
+  ],
+  "prep": 5,
+  "items": [
+   [
+    "whole",
+    1,
+    "cup"
+   ],
+   [
+    "cream",
+    0.5,
+    "cup"
+   ],
+   [
+    "sugar",
+    3,
+    "tbsp"
+   ],
+   [
+    "pudding",
+    1,
+    "tbsp"
+   ]
+  ],
+  "mix": [
+   [
+    "twix",
+    0.25,
+    "cup"
+   ]
+  ],
+  "source": "pudding",
+  "program": "ICE CREAM",
+  "note": "Whisk this base by hand; there is no cooking or cream cheese to soften. Break cookies or candy into small pieces and add them only after spinning. Cereal is best folded in by hand just before serving.",
+  "family": "dessert",
+  "easyFirst": "Whisk the whole milk, sugar and dry instant pudding mix until smooth and the sugar dissolves, then whisk in the heavy cream. Do not add any listed mix-ins yet."
+ },
+ {
+  "id": "easy-treat-kitkat",
+  "name": "Easy Kit Kat Cream",
+  "description": "Vanilla cream with chocolate wafer candy.",
+  "category": "easy",
+  "easyGroup": "treat",
+  "kicker": "EASY · TREAT YOURSELF",
+  "base": "Whole milk + cream + instant pudding",
+  "color": "#ddc49c",
+  "bg": "#eee4df",
+  "speck": "#805b43",
+  "type": "chunks",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "rich"
+  ],
+  "prep": 5,
+  "items": [
+   [
+    "whole",
+    1,
+    "cup"
+   ],
+   [
+    "cream",
+    0.5,
+    "cup"
+   ],
+   [
+    "sugar",
+    3,
+    "tbsp"
+   ],
+   [
+    "pudding",
+    1,
+    "tbsp"
+   ]
+  ],
+  "mix": [
+   [
+    "kitkat",
+    0.25,
+    "cup"
+   ]
+  ],
+  "source": "pudding",
+  "program": "ICE CREAM",
+  "note": "Whisk this base by hand; there is no cooking or cream cheese to soften. Break cookies or candy into small pieces and add them only after spinning. Cereal is best folded in by hand just before serving.",
+  "family": "dessert",
+  "easyFirst": "Whisk the whole milk, sugar and dry instant pudding mix until smooth and the sugar dissolves, then whisk in the heavy cream. Do not add any listed mix-ins yet."
+ },
+ {
+  "id": "easy-treat-mms",
+  "name": "Easy M&M’s Cream",
+  "description": "Vanilla cream with mini chocolate candies.",
+  "category": "easy",
+  "easyGroup": "treat",
+  "kicker": "EASY · TREAT YOURSELF",
+  "base": "Whole milk + cream + instant pudding",
+  "color": "#ddc49c",
+  "bg": "#eee4df",
+  "speck": "#805b43",
+  "type": "chunks",
+  "tags": [
+   "easy",
+   "quick",
+   "pudding",
+   "rich"
+  ],
+  "prep": 5,
+  "items": [
+   [
+    "whole",
+    1,
+    "cup"
+   ],
+   [
+    "cream",
+    0.5,
+    "cup"
+   ],
+   [
+    "sugar",
+    3,
+    "tbsp"
+   ],
+   [
+    "pudding",
+    1,
+    "tbsp"
+   ]
+  ],
+  "mix": [
+   [
+    "mms",
+    0.25,
+    "cup"
+   ]
+  ],
+  "source": "pudding",
+  "program": "ICE CREAM",
+  "note": "Whisk this base by hand; there is no cooking or cream cheese to soften. Break cookies or candy into small pieces and add them only after spinning. Cereal is best folded in by hand just before serving.",
+  "family": "dessert",
+  "easyFirst": "Whisk the whole milk, sugar and dry instant pudding mix until smooth and the sugar dissolves, then whisk in the heavy cream. Do not add any listed mix-ins yet."
+ }
+]);
+const healthierEasyIds=new Set(['easy-vanilla','easy-coffee','easy-mint-chocolate','easy-maple-pecan']);
+for(const r of recipes){if(isEasyRecipe(r)&&!r.easyGroup)r.easyGroup=r.category==='easy'?(healthierEasyIds.has(r.id)?'light':'treat'):r.category==='light'?'light':'treat';}
+function easyGroupMatches(r){return isEasyRecipe(r)&&(easyChoice==='all'||r.easyGroup===easyChoice);}
+
 function readState(){try{const d=JSON.parse(localStorage.getItem('creami-club-v1'));return {favorites:Array.isArray(d?.favorites)?d.favorites.filter(id=>recipes.some(r=>r.id===id)):[],planned:Array.isArray(d?.planned)?d.planned.filter(id=>recipes.some(r=>r.id===id)):[],checked:Array.isArray(d?.checked)?d.checked:[]};}catch{return{favorites:[],planned:[],checked:[]}}}
-let state=readState(),page='recipes',category='all',filters=new Set(),query='',family='all',limit=24;
+let state=readState(),page='recipes',category='all',filters=new Set(),query='',family='all',limit=24,easyChoice='all';
 const PAGE_SIZE=24;
 let storageWarning=false;
 function save(){try{localStorage.setItem('creami-club-v1',JSON.stringify(state));}catch{if(!storageWarning){toast('Browser storage is unavailable. Changes last for this visit.');storageWarning=true;}}counts();}
-function counts(){$('#fav-count').textContent=state.favorites.length;$('#shop-count').textContent=shoppingItems().length;$('#total-recipes').textContent=recipes.length;$('#light-count').textContent=recipes.filter(r=>r.category==='light').length;$('#treat-count').textContent=recipes.filter(r=>r.category==='treat').length;$('#easy-count').textContent=recipes.filter(isEasyRecipe).length;}
+function counts(){$('#fav-count').textContent=state.favorites.length;$('#shop-count').textContent=shoppingItems().length;$('#total-recipes').textContent=recipes.length;$('#light-count').textContent=recipes.filter(r=>r.category==='light').length;$('#treat-count').textContent=recipes.filter(r=>r.category==='treat').length;$('#easy-count').textContent=recipes.filter(isEasyRecipe).length;$('#easy-light-count').textContent=recipes.filter(r=>isEasyRecipe(r)&&r.easyGroup==='light').length;$('#easy-treat-count').textContent=recipes.filter(r=>isEasyRecipe(r)&&r.easyGroup==='treat').length;}
 const esc = s => String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function qty(n){const parts={0:'',0.0625:'1/16',0.125:'⅛',0.25:'¼',0.375:'⅜',0.5:'½',0.625:'⅝',0.75:'¾',0.875:'⅞'};const whole=Math.floor(n),fraction=Math.round((n-whole)*16)/16;if(fraction in parts)return `${whole||''}${whole&&fraction?' ':''}${parts[fraction]}`||'0';return String(Math.round(n*1000)/1000);}
 function measure(i){return `${qty(i[1])} ${i[2]}`;}
 function art(r){const uid=r.id;let toppings='';for(let i=0;i<19;i++){const x=67+(i*37)%123,y=75+(i*23)%76;if(r.type==='chunks')toppings+=`<rect x="${x}" y="${y}" width="${i%2?8:5}" height="${i%2?6:4}" rx="1" fill="${r.speck}" transform="rotate(${i*29} ${x} ${y})"/>`;else toppings+=`<ellipse cx="${x}" cy="${y}" rx="${r.type==='berry'?2.5:1}" ry="${r.type==='berry'?3:1.5}" fill="${r.speck}" opacity=".65"/>`;}
 return `<svg viewBox="0 0 260 210" aria-hidden="true"><defs><radialGradient id="g-${uid}" cx="35%" cy="25%"><stop stop-color="#fff4df"/><stop offset=".48" stop-color="${r.color}"/><stop offset="1" stop-color="${r.color}"/></radialGradient><filter id="t-${uid}"><feTurbulence type="fractalNoise" baseFrequency=".09" numOctaves="3" result="n"/><feDiffuseLighting in="n" lighting-color="white" surfaceScale="1.4" diffuseConstant=".4" result="l"><feDistantLight azimuth="35" elevation="55"/></feDiffuseLighting><feBlend in="SourceGraphic" in2="l" mode="soft-light"/></filter></defs><ellipse cx="132" cy="190" rx="69" ry="7" fill="#4a3a24" opacity=".09"/><path d="M59 131h143l-15 42q-5 15-57 15t-56-15z" fill="#fafbf6"/><ellipse cx="130" cy="131" rx="72" ry="18" fill="#d9d6c9"/><path d="M77 144q-29-8-25-32-7-22 12-38 1-26 26-28 27-16 47 1 25-11 43 7 25 1 23 26 20 18 7 40 6 24-24 26z" fill="url(#g-${uid})" filter="url(#t-${uid})"/>${toppings}<path d="M67 147q64 21 129 0" fill="none" stroke="#ffffff" stroke-width="5"/><path d="m91 165 3 10m17-8 1 10m18-9v10m19-11-1 10m18-12-2 10" stroke="#e0e3d7" stroke-width="2"/></svg>`;}
-function card(r){const saved=state.favorites.includes(r.id);return `<article class="card" style="--flavor-bg:${r.bg}"><div class="card-art">${art(r)}<span class="badge ${r.category}">${r.category==='easy'?'EASY INGREDIENTS & PREP':r.category==='light'?'LIGHTER SCOOP':'TREAT YOURSELF'}</span><button class="heart ${saved?'saved':''}" data-save="${r.id}" aria-label="${saved?'Unsave':'Save'} ${esc(r.name)}" aria-pressed="${saved}">${saved?'♥':'♡'}</button></div><div class="card-body"><p class="card-kicker">${r.kicker}</p><h3 class="card-title">${r.name}</h3><p class="card-description">${r.description}</p><div class="card-meta"><span>${r.prep} min prep</span><span>${ingredientCount(r)} ingredients</span><span>24h freeze</span><span>1 pint</span></div><div class="card-bottom"><button class="recipe-open" data-recipe="${r.id}">View recipe</button><button class="add-icon" data-add="${r.id}" aria-label="Add ${esc(r.name)} to shopping list">${state.planned.includes(r.id)?'✓':'+'}</button></div></div></article>`;}
+function card(r){const saved=state.favorites.includes(r.id);return `<article class="card" style="--flavor-bg:${r.bg}"><div class="card-art">${art(r)}<span class="badge ${r.category}">${r.category==='easy'?(r.easyGroup==='light'?'EASY · HEALTHIER':'EASY · TREAT YOURSELF'):r.category==='light'?'LIGHTER SCOOP':'TREAT YOURSELF'}</span><button class="heart ${saved?'saved':''}" data-save="${r.id}" aria-label="${saved?'Unsave':'Save'} ${esc(r.name)}" aria-pressed="${saved}">${saved?'♥':'♡'}</button></div><div class="card-body"><p class="card-kicker">${r.kicker}</p><h3 class="card-title">${r.name}</h3><p class="card-description">${r.description}</p><div class="card-meta"><span>${r.prep} min prep</span><span>${ingredientCount(r)} ingredients</span><span>24h freeze</span><span>1 pint</span></div><div class="card-bottom"><button class="recipe-open" data-recipe="${r.id}">View recipe</button><button class="add-icon" data-add="${r.id}" aria-label="Add ${esc(r.name)} to shopping list">${state.planned.includes(r.id)?'✓':'+'}</button></div></div></article>`;}
 function normalizeSearch(text){return text.toLowerCase().replace(/[’']/g,'').normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
-function matchingRecipes(){return recipes.filter(r=>(page!=='favorites'||state.favorites.includes(r.id))&&(category==='all'||(category==='easy'?isEasyRecipe(r):r.category===category))&&(family==='all'||r.family===family)&&[...filters].every(t=>r.tags.includes(t))&&(!query||normalizeSearch(`${r.name} ${r.description} ${r.base} ${[...r.items,...r.mix].map(i=>ingredients[i[0]][0]).join(' ')}`).includes(normalizeSearch(query))));}
+function matchingRecipes(){return recipes.filter(r=>(page!=='favorites'||state.favorites.includes(r.id))&&(category==='all'||(category==='easy'?easyGroupMatches(r):r.category===category))&&(family==='all'||r.family===family)&&[...filters].every(t=>r.tags.includes(t))&&(!query||normalizeSearch(`${r.name} ${r.description} ${r.base} ${[...r.items,...r.mix].map(i=>ingredients[i[0]][0]).join(' ')}`).includes(normalizeSearch(query))));}
 function render(){
  counts();const shop=page==='shopping';
  $('#hero').hidden=page!=='recipes';$('#recipe-controls').hidden=shop;$('#recipes').hidden=shop;$('#shopping').hidden=!shop;$('#how-banner').hidden=shop;$('#texture-banner').hidden=shop;$('#collection-note').hidden=shop;
- $('#easy-intro').hidden=shop||category!=='easy';
+ $('#easy-intro').hidden=shop||category!=='easy';$('#easy-split').hidden=shop||category!=='easy';document.querySelectorAll('[data-easy-group]').forEach(b=>{b.classList.toggle('selected',b.dataset.easyGroup===easyChoice);b.setAttribute('aria-pressed',String(b.dataset.easyGroup===easyChoice));});
  $('#page-title').textContent=shop?'Your next grocery run.':page==='favorites'?'Your favorite scoops.':category==='easy'?'Easy ingredients & prep.':"What's your scoop?";
  $('#page-subtitle').textContent=shop?'Everything you need, all in one place.':page==='favorites'?'The recipes you want to come back to.':`${recipes.length} ways to make room in your freezer.`;
  document.querySelectorAll('[data-page]').forEach(b=>b.classList.toggle('active',b.dataset.page===page));
@@ -6497,7 +8735,7 @@ function addRecipe(id){if(!state.planned.includes(id)){state.planned.push(id);sa
 function openModal(html){$('#detail-content').innerHTML=html;if(!$('#detail').open)$('#detail').showModal();$('#detail').scrollTop=0;}
 function recipeAllergens(r){
  const ids=[...r.items,...r.mix].map(i=>i[0]),risks=new Set();
- const groups={milk:['milk','yogurt','powder','shake','chocShake','whole','cream','cheese','butter','condensed','malt','whiteChips'],peanuts:['pb','reeses','snickers','butterfinger','peanuts','pbCookie'],'tree nuts':['pistachio','pecan','walnut','almond','almonds','hazelnuts','nutella'],'wheat/gluten':['wafer','graham','biscoff','spread','oreo','goldOreo','pretzel','brownie','cake','malt','chocCookie','gingersnap','twix','kitkat','cereal','fruityCereal','pbCookie'],'eggs (depending on product)':['brownie','cake','wafer','chocCookie']};
+ const groups={milk:['milk','yogurt','powder','shake','chocShake','whole','cream','cheese','butter','condensed','malt','whiteChips'],peanuts:['pb','reeses','snickers','butterfinger','peanuts','pbCookie'],'tree nuts':['regularPistachioPudding','pistachio','pecan','walnut','almond','almonds','hazelnuts','nutella'],'wheat/gluten':['wafer','graham','biscoff','spread','oreo','goldOreo','pretzel','brownie','cake','malt','chocCookie','gingersnap','twix','kitkat','cereal','fruityCereal','pbCookie'],'eggs (depending on product)':['brownie','cake','wafer','chocCookie']};
  for(const [allergen,keys] of Object.entries(groups))if(ids.some(id=>keys.includes(id)))risks.add(allergen);
  return risks.size?`Recipe ingredients include ${[...risks].join(', ')}. Check every package for soy, other allergens, and cross-contact warnings.`:'Check every product label for allergens and cross-contact warnings.';
 }
@@ -6521,18 +8759,18 @@ function recipeSteps(r){
  return [first,
   'Let the pudding mix hydrate for 2–3 minutes, then stir again. Taste the liquid base; brands and protein powders vary in sweetness.',
   'Pour into your compatible 16 oz pint below MAX FILL. Cover and freeze upright on a level surface for at least 24 hours.',
-  `Remove the storage lid and assemble according to your machine manual. Run ${r.program}. If crumbly, run RE-SPIN once without adding liquid. If it still needs help, add just 1 teaspoon of ${r.category==='treat'?'whole milk':'milk'}, then re-spin. Add a little more only if needed; too much makes it loose.`,
+  `Remove the storage lid and assemble according to your machine manual. Run ${r.program}. If crumbly, run RE-SPIN once without adding liquid. If it still needs help, add just 1 teaspoon of ${r.category==='treat'||r.tags.includes('rich')?'whole milk':'milk'}, then re-spin. Add a little more only if needed; too much makes it loose.`,
   ...(r.mix.length?['Once smooth, make a hole through the center. If the pint is too full, scoop out some ice cream to make room. Add the mix-ins and run MIX-IN. Follow the flavor note for ribbons, seeds, marshmallows or cereal that are better folded in by hand.']:[]),
   'Serve once smooth and scoopable. If it becomes too soft, chill briefly until firmer. Refrozen leftovers may need processing again according to your model’s manual.'
  ];
 }
 function recipeDetail(id){
  const r=recipes.find(r=>r.id===id);if(!r)return;
- const pudding=r.items.find(i=>['pudding','puddingSf','bananaPudding','chocPuddingSf','cheesecakePuddingSf'].includes(i[0]));
+ const pudding=r.items.find(i=>['pudding','puddingSf','bananaPudding','chocPuddingSf','cheesecakePuddingSf','regularChocPudding','regularPistachioPudding','regularButterscotchPudding'].includes(i[0]));
  const ingredientHTML=(items,label)=>`<h3>${label}</h3>${items.map(i=>`<label class="ingredient-row"><input type="checkbox"><span><b>${measure(i)}</b> ${ingredients[i[0]][0]}${i[0]==='powder'?' (about 30 g; check your label)':''}</span></label>`).join('')}`;
  const texture=pudding?`<div class="texture-helper"><div><span class="eyebrow">TEXTURE HELPER · INCLUDED IN YOUR LIST</span><b>${measure(pudding)} ${ingredients[pudding[0]][0]}</b><p>Use dry <strong>instant</strong> pudding mix, not prepared pudding or cook-and-serve. ${pudding[2]==='g'?'Weigh the 5 g portion; spoon weights differ between brands.':'Measure the dry powder with a level spoon.'} Let it hydrate before freezing. No extra xanthan gum is needed in this formula.</p></div><button class="text-button" id="texture-detail">Texture guide</button></div>`:'';
  const adaptation=r.category==='easy'?'Original quick flavor adaptation; not kitchen-tested. Base-method reference:':r.source==='banana'?'Adapted from Ninja’s banana pudding pie protein recipe.':r.id==='mango'?'Adapted from Ninja’s canned mango sorbet.':'Original flavor adaptation; not kitchen-tested. The link is a base-method reference, not a claim that the source tested this exact variation.';
- openModal(`<div class="detail-wrap"><p class="eyebrow">${r.category==='easy'?'EASY INGREDIENTS & PREP':r.category==='light'?'LIGHTER SCOOPS':'TREAT YOURSELF'}</p><h2>${r.name}</h2><p class="detail-intro">${r.description}</p><div class="nutrition"><div><strong>${r.prep} min</strong><span>hands-on prep</span></div><div><strong>24 hours</strong><span>freeze time</span></div><div><strong>1 pint</strong><span>16 oz container · about 4 portions</span></div></div>${texture}<p class="detail-note"><b>CREAMi setting: ${r.program}</b><br>${r.note}</p><div class="detail-columns"><div>${ingredientHTML(r.items,'What you’ll need')}${r.mix.length?ingredientHTML(r.mix,'After spinning · mix-ins'):''}</div><div><h3>Let’s make it</h3><ol class="steps">${recipeSteps(r).map(step=>`<li>${step}</li>`).join('')}</ol></div></div><div class="detail-actions"><button class="primary" data-add="${r.id}">Add ingredients to shopping list</button><button class="secondary" data-detail-save="${r.id}">${state.favorites.includes(r.id)?'Saved to favorites':'Save to favorites'}</button></div><p class="source-note">${adaptation} <a target="_blank" rel="noopener noreferrer" href="${sources[r.source][1]}">${sources[r.source][0]}</a>.${pudding&&r.source!=='banana'?' Texture reference: <a target="_blank" rel="noopener noreferrer" href="'+sources[r.category==='light'?'protein':'pudding'][1]+'">'+sources[r.category==='light'?'protein':'pudding'][0]+'</a>.':''}</p><p class="source-note">${r.category==='easy'?'This quick protein-shake base is simpler and less rich than a whole-milk-and-cream dessert base.':r.category==='light'?'Fruit and protein-focused recipes differ in richness; a lighter label is a collection name, not a promise of low calories.':'The whole-milk-and-cream base aims for a dense scoop-shop texture, but is not an exact Cold Stone formula.'} ${recipeAllergens(r)} Illustrations are flavor inspiration.</p></div>`);
+ openModal(`<div class="detail-wrap"><p class="eyebrow">${r.category==='easy'?(r.easyGroup==='light'?'EASY · HEALTHIER':'EASY · TREAT YOURSELF'):r.category==='light'?'LIGHTER SCOOPS':'TREAT YOURSELF'}</p><h2>${r.name}</h2><p class="detail-intro">${r.description}</p><div class="nutrition"><div><strong>${r.prep} min</strong><span>hands-on prep</span></div><div><strong>24 hours</strong><span>freeze time</span></div><div><strong>1 pint</strong><span>16 oz container · about 4 portions</span></div></div>${texture}<p class="detail-note"><b>CREAMi setting: ${r.program}</b><br>${r.note}</p><div class="detail-columns"><div>${ingredientHTML(r.items,'What you’ll need')}${r.mix.length?ingredientHTML(r.mix,'After spinning · mix-ins'):''}</div><div><h3>Let’s make it</h3><ol class="steps">${recipeSteps(r).map(step=>`<li>${step}</li>`).join('')}</ol></div></div><div class="detail-actions"><button class="primary" data-add="${r.id}">Add ingredients to shopping list</button><button class="secondary" data-detail-save="${r.id}">${state.favorites.includes(r.id)?'Saved to favorites':'Save to favorites'}</button></div><p class="source-note">${adaptation} <a target="_blank" rel="noopener noreferrer" href="${sources[r.source][1]}">${sources[r.source][0]}</a>.${pudding&&r.source!=='banana'?' Texture reference: <a target="_blank" rel="noopener noreferrer" href="'+sources[r.category==='light'||r.easyGroup==='light'?'protein':'pudding'][1]+'">'+sources[r.category==='light'||r.easyGroup==='light'?'protein':'pudding'][0]+'</a>.':''}</p><p class="source-note">${r.category==='easy'?(r.easyGroup==='light'?'This protein- or fruit-focused option is grouped as healthier; exact nutrition depends on brands and portions.':r.tags.includes('rich')?'This richer dairy dessert base is designed for a denser scoop.':'This treat option includes cookies, candy, or sweet sauces in a quick protein-shake base.'):r.category==='light'?'Fruit and protein-focused recipes differ in richness; a lighter label is a collection name, not a promise of low calories.':'The whole-milk-and-cream base aims for a dense scoop-shop texture, but is not an exact Cold Stone formula.'} ${recipeAllergens(r)} Illustrations are flavor inspiration.</p></div>`);
 }
 
 function shoppingItems(){const result=new Map();for(const r of recipes.filter(r=>state.planned.includes(r.id))){for(const i of [...r.items,...r.mix]){const [id,amount,unit]=i;if(!result.has(id))result.set(id,{id,name:ingredients[id][0],group:ingredients[id][1],amounts:new Map(),recipes:[]});const item=result.get(id);item.amounts.set(unit,(item.amounts.get(unit)||0)+amount);if(!item.recipes.includes(r.name))item.recipes.push(r.name);}}return [...result.values()].map(i=>({...i,amount:[...i.amounts].map(([unit,n])=>`${qty(n)} ${unit}`).join(' + ')})).sort((a,b)=>a.group.localeCompare(b.group)||a.name.localeCompare(b.name));}
@@ -6540,8 +8778,8 @@ function renderShopping(){const items=shoppingItems(),selected=recipes.filter(r=
 const groups=[...new Set(items.map(i=>i.group))];const checked=items.filter(i=>state.checked.includes(i.id)).length;
 $('#shopping').innerHTML=`<div class="shopping-layout"><div class="shopping-panel"><h3>What to buy <span class="info-text">${checked} of ${items.length} checked</span></h3>${groups.map(g=>`<h4>${g}</h4>${items.filter(i=>i.group===g).map(i=>`<label class="shopping-item ${state.checked.includes(i.id)?'checked':''}"><input type="checkbox" data-check="${i.id}" ${state.checked.includes(i.id)?'checked':''}><span class="item-text"><b>${i.name}</b><small>${i.amount} total<br>For: ${i.recipes.join(', ')}</small></span></label>`).join('')}`).join('')}<div class="shopping-tools"><button class="primary" id="copy-list">Copy list</button><button class="secondary" id="download-list">Download list</button><button class="text-button" id="uncheck-list">Uncheck all</button></div><p class="info-text">Amounts are what the recipes use. Choose packages that cover the totals. Pudding amounts refer to dry instant mix; sugar-free and regular mixes are listed separately. Extra re-spin milk and toppings are not included. Fruit-sorbet quantities are shopping estimates: use only what fits below MAX FILL.</p></div><aside class="shopping-panel"><p class="eyebrow">ON THE MENU</p><h3>${selected.length} ${selected.length===1?'recipe':'recipes'}, a happy freezer.</h3>${selected.map(r=>`<div class="planned"><span>${r.name}</span><button data-remove="${r.id}" aria-label="Remove ${r.name} from shopping list">×</button></div>`).join('')}<p class="info-text">Shared ingredients are combined automatically. Removing a recipe updates the quantities.</p><button class="text-button" id="clear-list">Clear shopping list</button></aside></div>`;}
 function shoppingText(){return `THE CREAMi CLUB — SHOPPING LIST\n\n${shoppingItems().map(i=>`${state.checked.includes(i.id)?'[x]':'[ ]'} ${i.name}: ${i.amount}`).join('\n')}\n\nRecipes: ${recipes.filter(r=>state.planned.includes(r.id)).map(r=>r.name).join(', ')}\nOptional re-spin milk and extra toppings are not included.`;}
-function resetAll(){category='all';filters.clear();query='';family='all';limit=PAGE_SIZE;$('#flavor-filter').value='all';$('#search').value='';document.querySelectorAll('[data-category]').forEach(b=>b.classList.toggle('selected',b.dataset.category==='all'));document.querySelectorAll('[data-filter]').forEach(b=>b.classList.remove('on'));page='recipes';render();}
-document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.page){page=b.dataset.page;category='all';filters.clear();query='';family='all';limit=PAGE_SIZE;$('#flavor-filter').value='all';$('#search').value='';document.querySelectorAll('[data-category]').forEach(x=>x.classList.toggle('selected',x.dataset.category==='all'));document.querySelectorAll('[data-filter]').forEach(x=>x.classList.remove('on'));render();if(page!=='recipes')$('#browse').scrollIntoView({behavior:'smooth'});}if(b.dataset.category){category=b.dataset.category;limit=PAGE_SIZE;document.querySelectorAll('[data-category]').forEach(x=>x.classList.toggle('selected',x===b));render();}if(b.dataset.filter){limit=PAGE_SIZE;const t=b.dataset.filter;filters.has(t)?filters.delete(t):filters.add(t);b.classList.toggle('on',filters.has(t));render();}if(b.hasAttribute('data-reset-all')||b.id==='reset')resetAll();if(b.dataset.recipe)recipeDetail(b.dataset.recipe);if(b.dataset.save)toggleFavorite(b.dataset.save);if(b.dataset.detailSave)toggleFavorite(b.dataset.detailSave);if(b.dataset.add)addRecipe(b.dataset.add);if(b.dataset.remove){state.planned=state.planned.filter(x=>x!==b.dataset.remove);pruneChecked();save();render();}if(b.classList.contains('close'))$('#detail').close();if(b.id==='explore')$('#browse').scrollIntoView({behavior:'smooth'});if(b.id==='copy-list'){try{await navigator.clipboard.writeText(shoppingText());toast('Shopping list copied.');}catch{toast('Copy is unavailable. Use Download list instead.');}}if(b.id==='download-list'){const url=URL.createObjectURL(new Blob([shoppingText()],{type:'text/plain'}));const a=document.createElement('a');a.href=url;a.download='creami-shopping-list.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),500);}if(b.id==='uncheck-list'){state.checked=[];save();render();}if(b.id==='clear-list'){state.planned=[];state.checked=[];save();render();}if(b.id==='theme-toggle')toggleTheme();if(b.id==='load-more'){limit+=PAGE_SIZE;render();}if(['texture-btn','texture-nav','texture-detail'].includes(b.id))showTexture();if(b.id==='tips-btn')showTips();if(b.id==='sources-btn')showSources();});
+function resetAll(){category='all';filters.clear();query='';family='all';easyChoice='all';limit=PAGE_SIZE;$('#flavor-filter').value='all';$('#search').value='';document.querySelectorAll('[data-category]').forEach(b=>b.classList.toggle('selected',b.dataset.category==='all'));document.querySelectorAll('[data-filter]').forEach(b=>b.classList.remove('on'));page='recipes';render();}
+document.addEventListener('click',async e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.page){page=b.dataset.page;category='all';filters.clear();query='';family='all';easyChoice='all';limit=PAGE_SIZE;$('#flavor-filter').value='all';$('#search').value='';document.querySelectorAll('[data-category]').forEach(x=>x.classList.toggle('selected',x.dataset.category==='all'));document.querySelectorAll('[data-filter]').forEach(x=>x.classList.remove('on'));render();if(page!=='recipes')$('#browse').scrollIntoView({behavior:'smooth'});}if(b.dataset.easyGroup){easyChoice=b.dataset.easyGroup;limit=PAGE_SIZE;render();}if(b.dataset.category){category=b.dataset.category;limit=PAGE_SIZE;document.querySelectorAll('[data-category]').forEach(x=>x.classList.toggle('selected',x===b));render();}if(b.dataset.filter){limit=PAGE_SIZE;const t=b.dataset.filter;filters.has(t)?filters.delete(t):filters.add(t);b.classList.toggle('on',filters.has(t));render();}if(b.hasAttribute('data-reset-all')||b.id==='reset')resetAll();if(b.dataset.recipe)recipeDetail(b.dataset.recipe);if(b.dataset.save)toggleFavorite(b.dataset.save);if(b.dataset.detailSave)toggleFavorite(b.dataset.detailSave);if(b.dataset.add)addRecipe(b.dataset.add);if(b.dataset.remove){state.planned=state.planned.filter(x=>x!==b.dataset.remove);pruneChecked();save();render();}if(b.classList.contains('close'))$('#detail').close();if(b.id==='explore')$('#browse').scrollIntoView({behavior:'smooth'});if(b.id==='copy-list'){try{await navigator.clipboard.writeText(shoppingText());toast('Shopping list copied.');}catch{toast('Copy is unavailable. Use Download list instead.');}}if(b.id==='download-list'){const url=URL.createObjectURL(new Blob([shoppingText()],{type:'text/plain'}));const a=document.createElement('a');a.href=url;a.download='creami-shopping-list.txt';a.click();setTimeout(()=>URL.revokeObjectURL(url),500);}if(b.id==='uncheck-list'){state.checked=[];save();render();}if(b.id==='clear-list'){state.planned=[];state.checked=[];save();render();}if(b.id==='theme-toggle')toggleTheme();if(b.id==='load-more'){limit+=PAGE_SIZE;render();}if(['texture-btn','texture-nav','texture-detail'].includes(b.id))showTexture();if(b.id==='tips-btn')showTips();if(b.id==='sources-btn')showSources();});
 function pruneChecked(){const valid=shoppingItems().map(i=>i.id);state.checked=state.checked.filter(x=>valid.includes(x));}
 document.addEventListener('change',e=>{if(e.target.id==='flavor-filter'){family=e.target.value;limit=PAGE_SIZE;render();}if(e.target.dataset.check){const id=e.target.dataset.check;state.checked=e.target.checked?[...new Set([...state.checked,id])]:state.checked.filter(x=>x!==id);save();render();}});
 $('#search').addEventListener('input',e=>{query=e.target.value.toLowerCase().trim();limit=PAGE_SIZE;render();});
